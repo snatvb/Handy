@@ -349,6 +349,14 @@
         "none": "No hi ha cap drecera configurada",
         "notFound": "No s'ha trobat la drecera",
         "pressKeys": "Premeu les tecles...",
+        "unbound": "Feu clic per definir",
+        "conflict": {
+          "title": "Voleu reassignar la drecera?",
+          "description": "{{shortcut}} ja s'està utilitzant. Voleu assignar-la a «{{target}}»?",
+          "releasedActions": "Aquestes accions perdran les seves dreceres de teclat:",
+          "cancel": "Cancel·la",
+          "reassign": "Reassigna"
+        },
         "bindings": {
           "transcribe": {
             "name": "Drecera de transcripció",
@@ -599,7 +607,18 @@
         "placeholder": "Afegiu una paraula",
         "add": "Afegiu",
         "remove": "Suprimiu {{word}}",
-        "duplicate": "«{{word}}» ja existeix"
+        "duplicate": "«{{word}}» ja existeix",
+        "wordLabel": "Grafia preferida",
+        "aliasesLabel": "Variants de reconeixement",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Les variants són opcionals. Separeu-les amb comes.",
+        "tooLong": "Cada terme i variant ha de tenir com a màxim 50 caràcters.",
+        "save": "Desa",
+        "cancel": "Cancel·la",
+        "edit": "Edita {{word}}",
+        "noAliases": "Cap variant de reconeixement",
+        "saveFailed": "No s'ha pogut desar el diccionari. S'han conservat les vostres edicions; torneu-ho a provar.",
+        "dictionaryDescription": "Un sol diccionari per a tots els models de transcripció. Les grafies preferides guien els models compatibles i corregeixen les transcripcions localment, abans del processament opcional amb IA. No cal cap processament amb IA. Les grafies properes es corregeixen automàticament; els termes curts requereixen una coincidència exacta."
       },
       "voiceActivityDetection": {
         "title": "Detecció d'activitat de veu",

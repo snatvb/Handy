@@ -349,6 +349,14 @@
         "none": "未設定快捷鍵",
         "notFound": "未找到快捷鍵",
         "pressKeys": "請按鍵...",
+        "unbound": "點擊以設定",
+        "conflict": {
+          "title": "重新指派快捷鍵？",
+          "description": "{{shortcut}} 已被使用。要將其指派給「{{target}}」嗎？",
+          "releasedActions": "這些操作將失去其鍵盤快捷鍵：",
+          "cancel": "取消",
+          "reassign": "重新指派"
+        },
         "bindings": {
           "transcribe": {
             "name": "轉錄快捷鍵",
@@ -599,7 +607,18 @@
         "placeholder": "新增詞彙",
         "add": "新增",
         "remove": "刪除 {{word}}",
-        "duplicate": "「{{word}}」已存在"
+        "duplicate": "「{{word}}」已存在",
+        "wordLabel": "偏好寫法",
+        "aliasesLabel": "辨識變體",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "變體為選填。請以逗號分隔。",
+        "tooLong": "每個詞彙與變體最多 50 個字元。",
+        "save": "儲存",
+        "cancel": "取消",
+        "edit": "編輯 {{word}}",
+        "noAliases": "沒有辨識變體",
+        "saveFailed": "無法儲存詞典。你的修改已保留，請重試。",
+        "dictionaryDescription": "所有轉錄模型共用一個詞典。偏好寫法會引導支援的模型，並在選用的 AI 處理之前於本機修正轉錄文字。不需要 AI 處理。相近的寫法會自動修正；較短的詞彙需要完全相符。"
       },
       "voiceActivityDetection": {
         "title": "語音活動偵測",

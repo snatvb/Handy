@@ -349,6 +349,14 @@
         "none": "Nessuna scorciatoia configurata",
         "notFound": "Scorciatoia non trovata",
         "pressKeys": "Premi i tasti...",
+        "unbound": "Clicca per impostare",
+        "conflict": {
+          "title": "Riassegnare la scorciatoia?",
+          "description": "{{shortcut}} è già in uso. Assegnarla a “{{target}}”?",
+          "releasedActions": "Queste azioni perderanno le loro scorciatoie da tastiera:",
+          "cancel": "Annulla",
+          "reassign": "Riassegna"
+        },
         "bindings": {
           "transcribe": {
             "name": "Scorciatoia Trascrizione",
@@ -599,7 +607,18 @@
         "placeholder": "Aggiungi una parola",
         "add": "Aggiungi",
         "remove": "Rimuovi {{word}}",
-        "duplicate": "\"{{word}}\" esiste già"
+        "duplicate": "\"{{word}}\" esiste già",
+        "wordLabel": "Grafia preferita",
+        "aliasesLabel": "Varianti di riconoscimento",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Le varianti sono facoltative. Separale con virgole.",
+        "tooLong": "Ogni termine e variante può contenere al massimo 50 caratteri.",
+        "save": "Salva",
+        "cancel": "Annulla",
+        "edit": "Modifica {{word}}",
+        "noAliases": "Nessuna variante di riconoscimento",
+        "saveFailed": "Impossibile salvare il dizionario. Le tue modifiche sono state conservate; riprova.",
+        "dictionaryDescription": "Un solo dizionario per tutti i modelli di trascrizione. Le grafie preferite guidano i modelli supportati e correggono le trascrizioni in locale, prima dell'elaborazione IA facoltativa. Non è richiesta alcuna elaborazione IA. Le grafie simili vengono corrette automaticamente; i termini brevi richiedono una corrispondenza esatta."
       },
       "voiceActivityDetection": {
         "title": "Rilevamento dell'attività vocale",

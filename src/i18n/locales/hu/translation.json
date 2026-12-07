@@ -1,4 +1,17 @@
 {
+  "replacements": {
+    "title": "Cserék",
+    "description": "Javítsa az ismétlődő felismerési hibákat. Adja meg a hallott változatokat és a helyettük kívánt szöveget.",
+    "add": "Csere hozzáadása",
+    "empty": "Még nincsenek cserék. Adjon hozzá egy nevet, kifejezést vagy szókapcsolatot, amelyet a Handy az Ön módján írjon.",
+    "editor": "Csere szerkesztője",
+    "removeVariant": "{{variant}} változat eltávolítása",
+    "variantPlaceholder": "Felismerési változat hozzáadása",
+    "addVariant": "Változat hozzáadása",
+    "variantHelp": "Változat hozzáadásához nyomjon Entert vagy vesszőt. Listát is beilleszthet. A változatok megadása nem kötelező.",
+    "replaceWith": "Csere erre",
+    "deleteFailed": "A cserét nem sikerült eltávolítani. Próbálja újra."
+  },
   "tray": {
     "settings": "Beállítások...",
     "checkUpdates": "Frissítések keresése...",
@@ -336,6 +349,14 @@
         "none": "Nincs beállított billentyűparancs",
         "notFound": "A billentyűparancs nem található",
         "pressKeys": "Nyomd meg a billentyűket...",
+        "unbound": "Kattintson a beállításhoz",
+        "conflict": {
+          "title": "Újra kiosztja a billentyűparancsot?",
+          "description": "A(z) {{shortcut}} már használatban van. Hozzárendeli ehhez: „{{target}}”?",
+          "releasedActions": "Ezek a műveletek elveszítik a billentyűparancsukat:",
+          "cancel": "Mégse",
+          "reassign": "Újrakiosztás"
+        },
         "bindings": {
           "transcribe": {
             "name": "Átírás billentyűparancsa",
@@ -344,10 +365,6 @@
           "cancel": {
             "name": "Megszakítás billentyűparancsa",
             "description": "Billentyűparancs az aktuális felvétel megszakításához."
-          },
-          "transcribe_with_post_process": {
-            "name": "Utófeldolgozás billentyűparancsa",
-            "description": "Opcionális: külön billentyűparancs, amely az átiratra mindig AI-alapú utófeldolgozást alkalmaz."
           }
         },
         "errors": {
@@ -590,7 +607,18 @@
         "placeholder": "Szó hozzáadása",
         "add": "Hozzáadás",
         "remove": "Eltávolítás: {{word}}",
-        "duplicate": "„{{word}}” már szerepel a listában"
+        "duplicate": "„{{word}}” már szerepel a listában",
+        "wordLabel": "Előnyben részesített helyesírás",
+        "aliasesLabel": "Felismerési változatok",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "A változatok megadása nem kötelező. Vesszővel válassza el őket.",
+        "tooLong": "Minden kifejezés és változat legfeljebb 50 karakter lehet.",
+        "save": "Mentés",
+        "cancel": "Mégse",
+        "edit": "{{word}} szerkesztése",
+        "noAliases": "Nincsenek felismerési változatok",
+        "saveFailed": "A szótárat nem sikerült menteni. A módosításai megmaradtak; próbálja újra.",
+        "dictionaryDescription": "Egyetlen szótár minden átirati modellhez. Az előnyben részesített helyesírások támogatják a kompatibilis modelleket, és helyben javítják az átiratokat az opcionális MI-feldolgozás előtt. MI-feldolgozás nem szükséges. A közeli írásmódokat automatikusan javítja; a rövid kifejezésekhez pontos egyezés kell."
       },
       "voiceActivityDetection": {
         "title": "Hangaktivitás-észlelés",
@@ -630,9 +658,6 @@
       }
     },
     "postProcessing": {
-      "hotkey": {
-        "title": "Billentyűparancs"
-      },
       "api": {
         "title": "API",
         "provider": {
@@ -690,6 +715,13 @@
         "cancel": "Mégse",
         "selectToEdit": "Válassz ki fent egy promptot a részleteinek megtekintéséhez és szerkesztéséhez.",
         "createFirst": "Az első utófeldolgozási promptod létrehozásához kattints fent az „Új prompt létrehozása” gombra."
+      },
+      "shortcuts": {
+        "title": "Prompt-modellek és billentyűparancsok",
+        "rowDescription": "Rögzítse és alakítsa át az átiratot ezzel a prompttal. Válassza ki a modelljét, vagy használja a fenti alapértelmezett modellt.",
+        "unbound": "Kattintson a beállításhoz",
+        "useGlobalModel": "Alapértelmezett: {{model}}",
+        "noModelConfigured": "nincs beállítva"
       }
     },
     "history": {

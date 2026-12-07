@@ -349,6 +349,14 @@
         "none": "Ingen genveje konfigureret",
         "notFound": "Genvej ikke fundet",
         "pressKeys": "Tryk på ønskede taster...",
+        "unbound": "Klik for at angive",
+        "conflict": {
+          "title": "Tildel genvej igen?",
+          "description": "{{shortcut}} er allerede i brug. Vil du tildele den til “{{target}}”?",
+          "releasedActions": "Disse handlinger mister deres tastaturgenveje:",
+          "cancel": "Annuller",
+          "reassign": "Tildel igen"
+        },
         "bindings": {
           "transcribe": {
             "name": "Transskriptionsgenvej",
@@ -599,7 +607,18 @@
         "placeholder": "Tilføj et ord",
         "add": "Tilføj",
         "remove": "Fjern {{word}}",
-        "duplicate": "\"{{word}}\" findes allerede"
+        "duplicate": "\"{{word}}\" findes allerede",
+        "wordLabel": "Foretrukken stavemåde",
+        "aliasesLabel": "Genkendelsesvarianter",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Varianter er valgfrie. Adskil dem med kommaer.",
+        "tooLong": "Hvert udtryk og hver variant må højst være på 50 tegn.",
+        "save": "Gem",
+        "cancel": "Annuller",
+        "edit": "Rediger {{word}}",
+        "noAliases": "Ingen genkendelsesvarianter",
+        "saveFailed": "Ordbogen kunne ikke gemmes. Dine ændringer er bevaret; prøv igen.",
+        "dictionaryDescription": "Én ordbog til alle transskriptionsmodeller. Foretrukne stavemåder vejleder understøttede modeller og retter transskriptioner lokalt, før valgfri AI-behandling. AI-behandling er ikke påkrævet. Tætte stavemåder rettes automatisk; korte udtryk kræver et nøjagtigt match."
       },
       "voiceActivityDetection": {
         "title": "Stemmeaktivitetsdetektion",

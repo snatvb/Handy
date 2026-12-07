@@ -349,6 +349,14 @@
         "none": "Belum ada pintasan yang diatur",
         "notFound": "Pintasan tidak ditemukan",
         "pressKeys": "Tekan tombol...",
+        "unbound": "Klik untuk mengatur",
+        "conflict": {
+          "title": "Tetapkan ulang pintasan?",
+          "description": "{{shortcut}} sudah digunakan. Tetapkan ke “{{target}}”?",
+          "releasedActions": "Tindakan ini akan kehilangan pintasan keyboardnya:",
+          "cancel": "Batal",
+          "reassign": "Tetapkan ulang"
+        },
         "bindings": {
           "transcribe": {
             "name": "Pintasan Transkripsi",
@@ -599,7 +607,18 @@
         "placeholder": "Tambahkan kata",
         "add": "Tambah",
         "remove": "Hapus {{word}}",
-        "duplicate": "\"{{word}}\" sudah ada"
+        "duplicate": "\"{{word}}\" sudah ada",
+        "wordLabel": "Ejaan pilihan",
+        "aliasesLabel": "Variasi pengenalan",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Variasi bersifat opsional. Pisahkan dengan koma.",
+        "tooLong": "Setiap istilah dan variasi maksimal 50 karakter.",
+        "save": "Simpan",
+        "cancel": "Batal",
+        "edit": "Edit {{word}}",
+        "noAliases": "Tidak ada variasi pengenalan",
+        "saveFailed": "Kamus tidak dapat disimpan. Perubahan Anda tetap dipertahankan; coba lagi.",
+        "dictionaryDescription": "Satu kamus untuk semua model transkripsi. Ejaan pilihan memandu model yang didukung dan mengoreksi transkrip secara lokal, sebelum pemrosesan AI opsional. Pemrosesan AI tidak diperlukan. Ejaan yang mirip dikoreksi secara otomatis; istilah pendek memerlukan kecocokan persis."
       },
       "voiceActivityDetection": {
         "title": "Deteksi Aktivitas Suara",

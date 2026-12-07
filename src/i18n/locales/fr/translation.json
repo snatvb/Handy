@@ -349,6 +349,14 @@
         "none": "Aucun raccourci configuré",
         "notFound": "Raccourci non trouvé",
         "pressKeys": "Appuyez sur les touches...",
+        "unbound": "Cliquer pour définir",
+        "conflict": {
+          "title": "Réaffecter le raccourci ?",
+          "description": "{{shortcut}} est déjà utilisé. L'affecter à « {{target}} » ?",
+          "releasedActions": "Ces actions perdront leurs raccourcis clavier :",
+          "cancel": "Annuler",
+          "reassign": "Réaffecter"
+        },
         "bindings": {
           "transcribe": {
             "name": "Raccourci de Transcription",
@@ -599,7 +607,18 @@
         "placeholder": "Ajouter un mot",
         "add": "Ajouter",
         "remove": "Supprimer {{word}}",
-        "duplicate": "\"{{word}}\" existe déjà"
+        "duplicate": "\"{{word}}\" existe déjà",
+        "wordLabel": "Orthographe préférée",
+        "aliasesLabel": "Variantes de reconnaissance",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Les variantes sont facultatives. Séparez-les par des virgules.",
+        "tooLong": "Chaque terme et chaque variante doit comporter 50 caractères au maximum.",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "edit": "Modifier {{word}}",
+        "noAliases": "Aucune variante de reconnaissance",
+        "saveFailed": "Impossible d'enregistrer le dictionnaire. Vos modifications ont été conservées ; réessayez.",
+        "dictionaryDescription": "Un seul dictionnaire pour tous les modèles de transcription. Les orthographes préférées guident les modèles compatibles et corrigent les transcriptions localement, avant le traitement IA facultatif. Aucun traitement IA n'est requis. Les orthographes proches sont corrigées automatiquement ; les termes courts exigent une correspondance exacte."
       },
       "voiceActivityDetection": {
         "title": "Détection d'activité vocale (VAD)",

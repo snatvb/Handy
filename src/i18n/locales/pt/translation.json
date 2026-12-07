@@ -349,6 +349,14 @@
         "none": "Nenhum atalho configurado",
         "notFound": "Atalho não encontrado",
         "pressKeys": "Pressione as teclas...",
+        "unbound": "Clique para definir",
+        "conflict": {
+          "title": "Reatribuir o atalho?",
+          "description": "{{shortcut}} já está em uso. Atribuí-lo a “{{target}}”?",
+          "releasedActions": "Estas ações perderão os seus atalhos de teclado:",
+          "cancel": "Cancelar",
+          "reassign": "Reatribuir"
+        },
         "bindings": {
           "transcribe": {
             "name": "Atalho de Transcrição",
@@ -599,7 +607,18 @@
         "placeholder": "Adicionar uma palavra",
         "add": "Adicionar",
         "remove": "Remover {{word}}",
-        "duplicate": "\"{{word}}\" já existe"
+        "duplicate": "\"{{word}}\" já existe",
+        "wordLabel": "Grafia preferida",
+        "aliasesLabel": "Variantes de reconhecimento",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "As variantes são opcionais. Separe-as com vírgulas.",
+        "tooLong": "Cada termo e variante deve ter no máximo 50 caracteres.",
+        "save": "Salvar",
+        "cancel": "Cancelar",
+        "edit": "Editar {{word}}",
+        "noAliases": "Sem variantes de reconhecimento",
+        "saveFailed": "Não foi possível salvar o dicionário. Suas edições foram mantidas; tente novamente.",
+        "dictionaryDescription": "Um único dicionário para todos os modelos de transcrição. As grafias preferidas orientam os modelos compatíveis e corrigem as transcrições localmente, antes do processamento opcional por IA. Não é necessário processamento por IA. Grafias próximas são corrigidas automaticamente; termos curtos exigem correspondência exata."
       },
       "voiceActivityDetection": {
         "title": "Detecção de atividade de voz",

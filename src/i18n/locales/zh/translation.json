@@ -349,6 +349,14 @@
         "none": "未配置快捷键",
         "notFound": "未找到快捷键",
         "pressKeys": "请按键...",
+        "unbound": "点击设置",
+        "conflict": {
+          "title": "重新分配快捷键？",
+          "description": "{{shortcut}} 已被占用。要将其分配给“{{target}}”吗？",
+          "releasedActions": "这些操作将失去其键盘快捷键：",
+          "cancel": "取消",
+          "reassign": "重新分配"
+        },
         "bindings": {
           "transcribe": {
             "name": "转录快捷键",
@@ -599,7 +607,18 @@
         "placeholder": "添加词汇",
         "add": "添加",
         "remove": "删除 {{word}}",
-        "duplicate": "\"{{word}}\" 已存在"
+        "duplicate": "\"{{word}}\" 已存在",
+        "wordLabel": "首选写法",
+        "aliasesLabel": "识别变体",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "变体为可选项。请用逗号分隔。",
+        "tooLong": "每个词条和变体最多 50 个字符。",
+        "save": "保存",
+        "cancel": "取消",
+        "edit": "编辑 {{word}}",
+        "noAliases": "没有识别变体",
+        "saveFailed": "无法保存词典。你的修改已保留，请重试。",
+        "dictionaryDescription": "所有转录模型共用一个词典。首选写法会引导受支持的模型，并在可选的 AI 处理之前于本地修正转录文本。无需 AI 处理。相近的写法会自动修正；较短的词条需要完全匹配。"
       },
       "voiceActivityDetection": {
         "title": "语音活动检测",

@@ -349,6 +349,14 @@
         "none": "Žádné zkratky nejsou nastavené",
         "notFound": "Zkratka nenalezena",
         "pressKeys": "Stiskněte klávesy...",
+        "unbound": "Kliknutím nastavíte",
+        "conflict": {
+          "title": "Přiřadit zkratku jinak?",
+          "description": "Zkratka {{shortcut}} se již používá. Přiřadit ji akci „{{target}}“?",
+          "releasedActions": "Tyto akce přijdou o své klávesové zkratky:",
+          "cancel": "Zrušit",
+          "reassign": "Přiřadit znovu"
+        },
         "bindings": {
           "transcribe": {
             "name": "Zkratka přepisu",
@@ -599,7 +607,18 @@
         "placeholder": "Přidat slovo",
         "add": "Přidat",
         "remove": "Odebrat {{word}}",
-        "duplicate": "\"{{word}}\" již existuje"
+        "duplicate": "\"{{word}}\" již existuje",
+        "wordLabel": "Preferovaný pravopis",
+        "aliasesLabel": "Varianty rozpoznání",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Varianty jsou volitelné. Oddělujte je čárkami.",
+        "tooLong": "Každý pojem a varianta smí mít nejvýše 50 znaků.",
+        "save": "Uložit",
+        "cancel": "Zrušit",
+        "edit": "Upravit {{word}}",
+        "noAliases": "Žádné varianty rozpoznání",
+        "saveFailed": "Slovník se nepodařilo uložit. Vaše úpravy zůstaly zachovány; zkuste to znovu.",
+        "dictionaryDescription": "Jeden slovník pro všechny modely přepisu. Preferované pravopisy vedou podporované modely a opravují přepisy lokálně, před volitelným zpracováním pomocí AI. Zpracování pomocí AI není nutné. Podobné pravopisy se opravují automaticky; krátké pojmy vyžadují přesnou shodu."
       },
       "voiceActivityDetection": {
         "title": "Detekce hlasové aktivity",

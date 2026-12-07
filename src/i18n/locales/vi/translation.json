@@ -349,6 +349,14 @@
         "none": "Chưa cấu hình phím tắt",
         "notFound": "Không tìm thấy phím tắt",
         "pressKeys": "Nhấn phím...",
+        "unbound": "Nhấp để đặt",
+        "conflict": {
+          "title": "Gán lại phím tắt?",
+          "description": "{{shortcut}} đã được sử dụng. Gán cho “{{target}}”?",
+          "releasedActions": "Các thao tác này sẽ mất phím tắt:",
+          "cancel": "Hủy",
+          "reassign": "Gán lại"
+        },
         "bindings": {
           "transcribe": {
             "name": "Phím tắt chuyển đổi",
@@ -599,7 +607,18 @@
         "placeholder": "Thêm một từ",
         "add": "Thêm",
         "remove": "Xóa {{word}}",
-        "duplicate": "\"{{word}}\" đã tồn tại"
+        "duplicate": "\"{{word}}\" đã tồn tại",
+        "wordLabel": "Cách viết ưu tiên",
+        "aliasesLabel": "Biến thể nhận dạng",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Biến thể là tùy chọn. Phân tách bằng dấu phẩy.",
+        "tooLong": "Mỗi thuật ngữ và biến thể tối đa 50 ký tự.",
+        "save": "Lưu",
+        "cancel": "Hủy",
+        "edit": "Chỉnh sửa {{word}}",
+        "noAliases": "Không có biến thể nhận dạng",
+        "saveFailed": "Không thể lưu từ điển. Các chỉnh sửa của bạn vẫn được giữ; hãy thử lại.",
+        "dictionaryDescription": "Một từ điển cho mọi mô hình phiên âm. Cách viết ưu tiên hướng dẫn các mô hình được hỗ trợ và sửa bản phiên âm cục bộ, trước khi xử lý AI tùy chọn. Không bắt buộc xử lý AI. Các cách viết gần giống được sửa tự động; thuật ngữ ngắn cần khớp chính xác."
       },
       "voiceActivityDetection": {
         "title": "Phát hiện hoạt động giọng nói",

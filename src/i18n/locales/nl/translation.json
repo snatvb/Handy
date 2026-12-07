@@ -349,6 +349,14 @@
         "none": "Geen sneltoetsen geconfigureerd",
         "notFound": "Sneltoets niet gevonden",
         "pressKeys": "Druk op toetsen...",
+        "unbound": "Klik om in te stellen",
+        "conflict": {
+          "title": "Sneltoets opnieuw toewijzen?",
+          "description": "{{shortcut}} is al in gebruik. Toewijzen aan “{{target}}”?",
+          "releasedActions": "Deze acties verliezen hun sneltoetsen:",
+          "cancel": "Annuleren",
+          "reassign": "Opnieuw toewijzen"
+        },
         "bindings": {
           "transcribe": {
             "name": "Sneltoets voor dicteren",
@@ -599,7 +607,18 @@
         "placeholder": "Woord toevoegen",
         "add": "Toevoegen",
         "remove": "{{word}} verwijderen",
-        "duplicate": "\"{{word}}\" bestaat al"
+        "duplicate": "\"{{word}}\" bestaat al",
+        "wordLabel": "Voorkeursspelling",
+        "aliasesLabel": "Herkenningsvarianten",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Varianten zijn optioneel. Scheid ze met komma's.",
+        "tooLong": "Elke term en variant mag maximaal 50 tekens bevatten.",
+        "save": "Opslaan",
+        "cancel": "Annuleren",
+        "edit": "{{word}} bewerken",
+        "noAliases": "Geen herkenningsvarianten",
+        "saveFailed": "Het woordenboek kon niet worden opgeslagen. Je wijzigingen zijn bewaard; probeer het opnieuw.",
+        "dictionaryDescription": "Eén woordenboek voor alle transcriptiemodellen. Voorkeursspellingen sturen ondersteunde modellen aan en corrigeren transcripties lokaal, vóór de optionele AI-verwerking. AI-verwerking is niet vereist. Vergelijkbare spellingen worden automatisch gecorrigeerd; korte termen vereisen een exacte overeenkomst."
       },
       "voiceActivityDetection": {
         "title": "Spraakactiviteitsdetectie (VAD)",

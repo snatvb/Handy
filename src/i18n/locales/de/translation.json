@@ -349,6 +349,14 @@
         "none": "Keine Tastenkürzel konfiguriert",
         "notFound": "Tastenkürzel nicht gefunden",
         "pressKeys": "Tasten drücken...",
+        "unbound": "Zum Festlegen klicken",
+        "conflict": {
+          "title": "Tastenkürzel neu zuweisen?",
+          "description": "{{shortcut}} wird bereits verwendet. Der Aktion „{{target}}“ zuweisen?",
+          "releasedActions": "Diese Aktionen verlieren ihre Tastenkürzel:",
+          "cancel": "Abbrechen",
+          "reassign": "Neu zuweisen"
+        },
         "bindings": {
           "transcribe": {
             "name": "Transkriptions-Tastenkürzel",
@@ -599,7 +607,18 @@
         "placeholder": "Wort hinzufügen",
         "add": "Hinzufügen",
         "remove": "{{word}} entfernen",
-        "duplicate": "\"{{word}}\" existiert bereits"
+        "duplicate": "\"{{word}}\" existiert bereits",
+        "wordLabel": "Bevorzugte Schreibweise",
+        "aliasesLabel": "Erkennungsvarianten",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Varianten sind optional. Mit Kommas trennen.",
+        "tooLong": "Jeder Begriff und jede Variante darf höchstens 50 Zeichen lang sein.",
+        "save": "Speichern",
+        "cancel": "Abbrechen",
+        "edit": "{{word}} bearbeiten",
+        "noAliases": "Keine Erkennungsvarianten",
+        "saveFailed": "Das Wörterbuch konnte nicht gespeichert werden. Ihre Änderungen bleiben erhalten; versuchen Sie es erneut.",
+        "dictionaryDescription": "Ein Wörterbuch für alle Transkriptionsmodelle. Bevorzugte Schreibweisen leiten unterstützte Modelle an und korrigieren Transkripte lokal, vor der optionalen KI-Verarbeitung. KI-Verarbeitung ist nicht erforderlich. Ähnliche Schreibweisen werden automatisch korrigiert; kurze Begriffe erfordern eine exakte Übereinstimmung."
       },
       "voiceActivityDetection": {
         "title": "Sprachaktivitätserkennung (VAD)",

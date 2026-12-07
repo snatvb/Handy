@@ -349,6 +349,14 @@
         "none": "설정된 단축키 없음",
         "notFound": "단축키를 찾을 수 없음",
         "pressKeys": "키를 눌러주세요...",
+        "unbound": "클릭하여 설정",
+        "conflict": {
+          "title": "단축키를 다시 지정할까요?",
+          "description": "{{shortcut}}은(는) 이미 사용 중입니다. “{{target}}”에 지정할까요?",
+          "releasedActions": "다음 동작은 키보드 단축키가 해제됩니다:",
+          "cancel": "취소",
+          "reassign": "다시 지정"
+        },
         "bindings": {
           "transcribe": {
             "name": "음성 텍스트 변환 단축키",
@@ -599,7 +607,18 @@
         "placeholder": "단어 추가",
         "add": "추가",
         "remove": "{{word}} 제거",
-        "duplicate": "\"{{word}}\"이(가) 이미 존재합니다"
+        "duplicate": "\"{{word}}\"이(가) 이미 존재합니다",
+        "wordLabel": "선호 표기",
+        "aliasesLabel": "인식 변형",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "변형은 선택 사항입니다. 쉼표로 구분하세요.",
+        "tooLong": "각 용어와 변형은 최대 50자여야 합니다.",
+        "save": "저장",
+        "cancel": "취소",
+        "edit": "{{word}} 편집",
+        "noAliases": "인식 변형 없음",
+        "saveFailed": "사전을 저장하지 못했습니다. 편집 내용은 유지되었으니 다시 시도하세요.",
+        "dictionaryDescription": "모든 전사 모델이 하나의 사전을 공유합니다. 선호 표기는 지원되는 모델을 안내하고, 선택적 AI 처리 전에 전사 결과를 로컬에서 교정합니다. AI 처리는 필수가 아닙니다. 비슷한 표기는 자동으로 교정되며, 짧은 용어는 정확히 일치해야 합니다."
       },
       "voiceActivityDetection": {
         "title": "음성 활동 감지",

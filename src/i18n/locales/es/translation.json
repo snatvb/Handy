@@ -349,6 +349,14 @@
         "none": "No hay atajos configurados",
         "notFound": "Atajo no encontrado",
         "pressKeys": "Presiona teclas...",
+        "unbound": "Haz clic para asignar",
+        "conflict": {
+          "title": "¿Reasignar el atajo?",
+          "description": "{{shortcut}} ya está en uso. ¿Asignarlo a «{{target}}»?",
+          "releasedActions": "Estas acciones perderán sus atajos de teclado:",
+          "cancel": "Cancelar",
+          "reassign": "Reasignar"
+        },
         "bindings": {
           "transcribe": {
             "name": "Atajo de transcripción",
@@ -599,7 +607,18 @@
         "placeholder": "Agregar una palabra",
         "add": "Agregar",
         "remove": "Eliminar {{word}}",
-        "duplicate": "\"{{word}}\" ya existe"
+        "duplicate": "\"{{word}}\" ya existe",
+        "wordLabel": "Ortografía preferida",
+        "aliasesLabel": "Variantes de reconocimiento",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Las variantes son opcionales. Sepáralas con comas.",
+        "tooLong": "Cada término y variante debe tener 50 caracteres como máximo.",
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "edit": "Editar {{word}}",
+        "noAliases": "Sin variantes de reconocimiento",
+        "saveFailed": "No se pudo guardar el diccionario. Tus cambios se han conservado; inténtalo de nuevo.",
+        "dictionaryDescription": "Un solo diccionario para todos los modelos de transcripción. Las ortografías preferidas guían a los modelos compatibles y corrigen las transcripciones localmente, antes del procesamiento opcional con IA. No se requiere procesamiento con IA. Las ortografías cercanas se corrigen automáticamente; los términos cortos requieren coincidencia exacta."
       },
       "voiceActivityDetection": {
         "title": "Detección de actividad de voz",

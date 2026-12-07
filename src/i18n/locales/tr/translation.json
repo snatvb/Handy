@@ -349,6 +349,14 @@
         "none": "Kısayol yapılandırılmadı",
         "notFound": "Kısayol bulunamadı",
         "pressKeys": "Tuşlara basın...",
+        "unbound": "Ayarlamak için tıklayın",
+        "conflict": {
+          "title": "Kısayol yeniden atansın mı?",
+          "description": "{{shortcut}} zaten kullanımda. “{{target}}” eylemine atansın mı?",
+          "releasedActions": "Bu eylemler klavye kısayollarını kaybedecek:",
+          "cancel": "İptal",
+          "reassign": "Yeniden ata"
+        },
         "bindings": {
           "transcribe": {
             "name": "Transkripsiyon Kısayolu",
@@ -599,7 +607,18 @@
         "placeholder": "Kelime ekle",
         "add": "Ekle",
         "remove": "{{word}} Kaldır",
-        "duplicate": "\"{{word}}\" zaten mevcut"
+        "duplicate": "\"{{word}}\" zaten mevcut",
+        "wordLabel": "Tercih edilen yazım",
+        "aliasesLabel": "Tanıma varyantları",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Varyantlar isteğe bağlıdır. Virgülle ayırın.",
+        "tooLong": "Her terim ve varyant en fazla 50 karakter olmalıdır.",
+        "save": "Kaydet",
+        "cancel": "İptal",
+        "edit": "{{word}} düzenle",
+        "noAliases": "Tanıma varyantı yok",
+        "saveFailed": "Sözlük kaydedilemedi. Düzenlemeleriniz korundu; tekrar deneyin.",
+        "dictionaryDescription": "Tüm transkripsiyon modelleri için tek sözlük. Tercih edilen yazımlar desteklenen modellere yol gösterir ve isteğe bağlı yapay zekâ işlemesinden önce transkriptleri yerel olarak düzeltir. Yapay zekâ işlemesi gerekmez. Yakın yazımlar otomatik düzeltilir; kısa terimler tam eşleşme gerektirir."
       },
       "voiceActivityDetection": {
         "title": "Ses Etkinliği Algılama",

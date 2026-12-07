@@ -349,6 +349,14 @@
         "none": "Inga kortkommandon konfigurerade",
         "notFound": "Kortkommando hittades inte",
         "pressKeys": "Tryck på tangenter...",
+        "unbound": "Klicka för att ange",
+        "conflict": {
+          "title": "Tilldela genvägen på nytt?",
+          "description": "{{shortcut}} används redan. Tilldela den till ”{{target}}”?",
+          "releasedActions": "Dessa åtgärder förlorar sina kortkommandon:",
+          "cancel": "Avbryt",
+          "reassign": "Tilldela på nytt"
+        },
         "bindings": {
           "transcribe": {
             "name": "Kortkommando för transkribering",
@@ -599,7 +607,18 @@
         "placeholder": "Lägg till ett ord",
         "add": "Lägg till",
         "remove": "Ta bort {{word}}",
-        "duplicate": "\"{{word}}\" finns redan"
+        "duplicate": "\"{{word}}\" finns redan",
+        "wordLabel": "Önskad stavning",
+        "aliasesLabel": "Igenkänningsvarianter",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Varianter är valfria. Separera med kommatecken.",
+        "tooLong": "Varje term och variant får vara högst 50 tecken.",
+        "save": "Spara",
+        "cancel": "Avbryt",
+        "edit": "Redigera {{word}}",
+        "noAliases": "Inga igenkänningsvarianter",
+        "saveFailed": "Ordlistan kunde inte sparas. Dina ändringar har behållits; försök igen.",
+        "dictionaryDescription": "En ordlista för alla transkriptionsmodeller. Önskade stavningar vägleder modeller som stöds och rättar transkriptioner lokalt, före valfri AI-bearbetning. AI-bearbetning krävs inte. Närliggande stavningar rättas automatiskt; korta termer kräver exakt matchning."
       },
       "voiceActivityDetection": {
         "title": "Röstaktivitetsdetektering",

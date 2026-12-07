@@ -349,6 +349,14 @@
         "none": "Brak skonfigurowanych skrótów",
         "notFound": "Nie znaleziono skrótu",
         "pressKeys": "Naciśnij klawisze...",
+        "unbound": "Kliknij, aby ustawić",
+        "conflict": {
+          "title": "Przypisać skrót ponownie?",
+          "description": "Skrót {{shortcut}} jest już używany. Przypisać go do „{{target}}”?",
+          "releasedActions": "Te akcje utracą swoje skróty klawiszowe:",
+          "cancel": "Anuluj",
+          "reassign": "Przypisz ponownie"
+        },
         "bindings": {
           "transcribe": {
             "name": "Skrót transkrypcji",
@@ -599,7 +607,18 @@
         "placeholder": "Dodaj słowo",
         "add": "Dodaj",
         "remove": "Usuń {{word}}",
-        "duplicate": "\"{{word}}\" już istnieje"
+        "duplicate": "\"{{word}}\" już istnieje",
+        "wordLabel": "Preferowana pisownia",
+        "aliasesLabel": "Warianty rozpoznawania",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "Warianty są opcjonalne. Oddzielaj je przecinkami.",
+        "tooLong": "Każde hasło i wariant może mieć najwyżej 50 znaków.",
+        "save": "Zapisz",
+        "cancel": "Anuluj",
+        "edit": "Edytuj {{word}}",
+        "noAliases": "Brak wariantów rozpoznawania",
+        "saveFailed": "Nie udało się zapisać słownika. Twoje zmiany zostały zachowane; spróbuj ponownie.",
+        "dictionaryDescription": "Jeden słownik dla wszystkich modeli transkrypcji. Preferowana pisownia kieruje obsługiwanymi modelami i poprawia transkrypcje lokalnie, przed opcjonalnym przetwarzaniem przez AI. Przetwarzanie przez AI nie jest wymagane. Podobna pisownia jest poprawiana automatycznie; krótkie hasła wymagają dokładnego dopasowania."
       },
       "voiceActivityDetection": {
         "title": "Wykrywanie aktywności głosowej",

@@ -349,6 +349,14 @@
         "none": "ショートカットが設定されていません",
         "notFound": "ショートカットが見つかりません",
         "pressKeys": "キーを押してください…",
+        "unbound": "クリックして設定",
+        "conflict": {
+          "title": "ショートカットを再割り当てしますか？",
+          "description": "{{shortcut}} はすでに使用されています。「{{target}}」に割り当てますか？",
+          "releasedActions": "次の操作はキーボードショートカットが解除されます：",
+          "cancel": "キャンセル",
+          "reassign": "再割り当て"
+        },
         "bindings": {
           "transcribe": {
             "name": "文字起こしのショートカット",
@@ -599,7 +607,18 @@
         "placeholder": "単語を追加",
         "add": "追加",
         "remove": "{{word}}を削除",
-        "duplicate": "「{{word}}」は既に存在します"
+        "duplicate": "「{{word}}」は既に存在します",
+        "wordLabel": "優先する表記",
+        "aliasesLabel": "認識バリエーション",
+        "aliasesPlaceholder": "GSX, джи эс икс, джей эс икс",
+        "aliasesHelp": "バリエーションは任意です。カンマで区切ってください。",
+        "tooLong": "各用語とバリエーションは50文字以内にしてください。",
+        "save": "保存",
+        "cancel": "キャンセル",
+        "edit": "{{word}} を編集",
+        "noAliases": "認識バリエーションなし",
+        "saveFailed": "辞書を保存できませんでした。編集内容は保持されています。もう一度お試しください。",
+        "dictionaryDescription": "すべての文字起こしモデルで共通の辞書です。優先する表記は、対応モデルを誘導し、任意のAI処理の前にローカルで文字起こしを修正します。AI処理は必須ではありません。近い表記は自動的に修正され、短い用語は完全一致のみが対象です。"
       },
       "voiceActivityDetection": {
         "title": "音声区間検出 (VAD)",
