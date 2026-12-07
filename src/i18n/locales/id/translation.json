@@ -628,6 +628,15 @@
         "title": "Pemisahan Audio Panjang",
         "description": "Memisahkan rekaman panjang pada jeda sebelum ditranskripsi, yang biasanya meningkatkan kinerja transkripsi. File yang ditranskripsi dan transkripsi ulang yang panjang selalu dipisahkan."
       },
+      "remoteTranscription": {
+        "title": "Server T3 Code",
+        "description": "Kirim rekaman ke server T3 Code alih-alih memuat model di komputer ini. Pratinjau langsung mati dalam mode ini.",
+        "urlLabel": "Alamat Server",
+        "urlHelp": "Alamat server T3 Code, termasuk port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Token Akses",
+        "tokenHelp": "Buat di server dengan: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Batasi Otomatis ke bahasa saya",
         "description": "Otomatis hanya memilih dari bahasa pilihan Anda, menggunakan pendeteksi bahasa kecil. Aktifkan jika Otomatis terus memilih bahasa yang tidak Anda gunakan",

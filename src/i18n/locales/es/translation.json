@@ -628,6 +628,15 @@
         "title": "División de audio largo",
         "description": "Divide las grabaciones largas en las pausas antes de transcribirlas, lo que normalmente mejora el rendimiento de la transcripción. Los archivos transcritos y las re-transcripciones largas siempre se dividen."
       },
+      "remoteTranscription": {
+        "title": "Servidor T3 Code",
+        "description": "Envía las grabaciones a un servidor T3 Code en lugar de cargar un modelo en este equipo. La vista previa en vivo se desactiva en este modo.",
+        "urlLabel": "Dirección del servidor",
+        "urlHelp": "Dirección del servidor T3 Code, incluido el puerto.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Token de acceso",
+        "tokenHelp": "Créalo en el servidor con: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Limitar Automático a mis idiomas",
         "description": "Automático solo elige entre tus idiomas preferidos, usando un pequeño detector de idioma. Actívalo si Automático sigue eligiendo un idioma que no hablas",

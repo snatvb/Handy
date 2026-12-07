@@ -258,7 +258,7 @@ fn is_loopback(url: &str) -> bool {
 /// connects directly for loopback providers. A short idle timeout and TCP
 /// keepalive keep the pool from handing out connections that died during sleep
 /// or a network change.
-fn shared_client(base_url: &str) -> Result<&'static reqwest::Client, String> {
+pub(crate) fn shared_client(base_url: &str) -> Result<&'static reqwest::Client, String> {
     static PROXIED: OnceLock<reqwest::Client> = OnceLock::new();
     static DIRECT: OnceLock<reqwest::Client> = OnceLock::new();
     let direct = is_loopback(base_url);
@@ -368,7 +368,7 @@ fn sanitized_url_for_log(url: &str) -> String {
         .unwrap_or_else(|_| "<invalid URL>".to_string())
 }
 
-fn report_reqwest_error(context: &str, error: &reqwest::Error) -> String {
+pub(crate) fn report_reqwest_error(context: &str, error: &reqwest::Error) -> String {
     let kinds = reqwest_error_kinds(error);
     let url = error
         .url()

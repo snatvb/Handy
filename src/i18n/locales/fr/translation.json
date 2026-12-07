@@ -628,6 +628,15 @@
         "title": "Découpage des longs enregistrements",
         "description": "Découpe les longs enregistrements aux pauses avant la transcription, ce qui améliore généralement la qualité de la transcription. Les fichiers transcrits et les longues re-transcriptions sont toujours découpés."
       },
+      "remoteTranscription": {
+        "title": "Serveur T3 Code",
+        "description": "Envoyer les enregistrements à un serveur T3 Code au lieu de charger un modèle sur cet ordinateur. L'aperçu en direct est désactivé dans ce mode.",
+        "urlLabel": "Adresse du serveur",
+        "urlHelp": "Adresse du serveur T3 Code, port compris.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Jeton d'accès",
+        "tokenHelp": "Créez-en un sur le serveur avec : t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Limiter Automatique à mes langues",
         "description": "Automatique ne choisit que parmi vos langues préférées, grâce à un petit détecteur de langue. Activez cette option si Automatique choisit souvent une langue que vous ne parlez pas",

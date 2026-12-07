@@ -628,6 +628,15 @@
         "title": "Opdeling af lang lyd",
         "description": "Deler lange optagelser ved pauser før transskribering, hvilket typisk forbedrer transskriptionen. Transskriberede filer og lange gentransskriberinger deles altid."
       },
+      "remoteTranscription": {
+        "title": "T3 Code-server",
+        "description": "Send optagelser til en T3 Code-server i stedet for at indlæse en model på denne computer. Live-forhåndsvisning er slået fra i denne tilstand.",
+        "urlLabel": "Serveradresse",
+        "urlHelp": "Adressen på T3 Code-serveren inklusive port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Adgangstoken",
+        "tokenHelp": "Opret et på serveren med: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Begræns Automatisk til mine sprog",
         "description": "Automatisk vælger kun blandt dine foretrukne sprog ved hjælp af en lille sprogregistrering. Slå det til, hvis Automatisk bliver ved med at vælge et sprog, du ikke taler",

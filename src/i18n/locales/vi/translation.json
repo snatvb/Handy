@@ -628,6 +628,15 @@
         "title": "Chia nhỏ âm thanh dài",
         "description": "Chia các bản ghi dài tại các khoảng ngắt trước khi chuyển thành văn bản, điều này thường cải thiện hiệu quả chuyển văn bản. Tệp được chép lời và các lần phiên âm lại dài luôn được chia nhỏ."
       },
+      "remoteTranscription": {
+        "title": "Máy chủ T3 Code",
+        "description": "Gửi bản ghi đến máy chủ T3 Code thay vì tải mô hình trên máy tính này. Xem trước trực tiếp bị tắt ở chế độ này.",
+        "urlLabel": "Địa chỉ máy chủ",
+        "urlHelp": "Địa chỉ máy chủ T3 Code, kèm cổng.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Mã truy cập",
+        "tokenHelp": "Tạo trên máy chủ bằng lệnh: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Giới hạn Tự động trong ngôn ngữ của tôi",
         "description": "Tự động chỉ chọn trong các ngôn ngữ ưu tiên của bạn, nhờ một trình nhận diện ngôn ngữ nhỏ. Bật lên nếu Tự động cứ chọn một ngôn ngữ bạn không nói",

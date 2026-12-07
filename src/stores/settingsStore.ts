@@ -13,6 +13,7 @@ import type {
   TranscribeAcceleratorSetting,
   ShortcutActivation,
   VadBackend,
+  RemoteTranscription,
   LanguageDetectionMode,
 } from "@/bindings";
 import { commands } from "@/bindings";
@@ -221,6 +222,8 @@ const settingUpdaters: {
   vad_enabled: (value) => commands.changeVadEnabledSetting(value as boolean),
   long_form_chunking: (value) =>
     commands.changeLongFormChunkingSetting(value as boolean),
+  remote_transcription: (value) =>
+    commands.changeRemoteTranscriptionSetting(value as RemoteTranscription),
   vad_backend: async (value) => {
     const result = await commands.changeVadBackendSetting(value as VadBackend);
     if (result.status === "error") {

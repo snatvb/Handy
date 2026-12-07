@@ -628,6 +628,15 @@
         "title": "長音訊分段",
         "description": "在轉錄前依停頓處將長錄音分段，通常可以提升轉錄效果。轉錄檔案與較長的重新轉錄一律會分段。"
       },
+      "remoteTranscription": {
+        "title": "T3 Code 伺服器",
+        "description": "將錄音傳送到 T3 Code 伺服器，而不是在本機載入模型。此模式下即時預覽會關閉。",
+        "urlLabel": "伺服器位址",
+        "urlHelp": "T3 Code 伺服器位址，包含連接埠。",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "存取權杖",
+        "tokenHelp": "在伺服器上用以下指令建立： t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "將自動模式限制為我的語言",
         "description": "自動模式會藉助一個小型語言偵測器，只從你的偏好語言中選擇。如果自動模式總是選到你不說的語言，請開啟此項",

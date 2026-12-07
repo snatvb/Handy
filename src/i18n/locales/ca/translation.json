@@ -628,6 +628,15 @@
         "title": "Divisió d'àudio llarg",
         "description": "Divideix els enregistraments llargs a les pauses abans de transcriure'ls, cosa que normalment millora el rendiment de la transcripció. Els fitxers transcrits i les retranscripcions llargues sempre es divideixen."
       },
+      "remoteTranscription": {
+        "title": "Servidor T3 Code",
+        "description": "Envia les gravacions a un servidor T3 Code en lloc de carregar un model en aquest ordinador. La previsualització en directe està desactivada en aquest mode.",
+        "urlLabel": "Adreça del servidor",
+        "urlHelp": "Adreça del servidor T3 Code, amb el port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Testimoni d'accés",
+        "tokenHelp": "Crea'l al servidor amb: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Limita Automàtica als meus idiomes",
         "description": "Automàtica només tria entre els teus idiomes preferits, amb un petit detector d'idioma. Activa-ho si Automàtica tria sovint un idioma que no parles",

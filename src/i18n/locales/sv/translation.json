@@ -628,6 +628,15 @@
         "title": "Dela upp långt ljud",
         "description": "Delar upp långa inspelningar vid pauser före transkribering, vilket oftast förbättrar transkriberingen. Transkriberade filer och långa omtranskriberingar delas alltid upp."
       },
+      "remoteTranscription": {
+        "title": "T3 Code-server",
+        "description": "Skicka inspelningar till en T3 Code-server i stället för att ladda en modell på den här datorn. Liveförhandsvisning är av i det här läget.",
+        "urlLabel": "Serveradress",
+        "urlHelp": "Adress till T3 Code-servern, inklusive port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Åtkomsttoken",
+        "tokenHelp": "Skapa en på servern med: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Begränsa Automatiskt till mina språk",
         "description": "Automatiskt väljer bara bland dina föredragna språk med hjälp av en liten språkidentifiering. Slå på det om Automatiskt fortsätter att välja ett språk du inte talar",

@@ -1017,11 +1017,12 @@ impl TranscriptionManager {
             });
         }
 
+        let settings = get_settings(&self.app_handle);
         let outcome = match live {
             Some(outcome) => outcome,
+            None if settings.remote_transcription.is_active() => decode_remote(&settings, &audio)?,
             None => self.decode_batch(audio)?,
         };
-        let settings = get_settings(&self.app_handle);
         let language = outcome
             .setup
             .spoken_language(outcome.model_detected_language.as_deref());
@@ -1387,6 +1388,45 @@ fn run_setup(info: &LoadedInfo, settings: &AppSettings, language: LanguageDecisi
         languages,
         applied_language_hint,
         output_was_translated,
+    }
+}
+
+/// A whole clip transcribed on the T3 Code server. The server's model is
+/// unknown here, so the run follows the selected language as given.
+fn decode_remote(settings: &AppSettings, audio: &[f32]) -> Result<RunOutcome> {
+    let setup = remote_setup(settings);
+    let text = crate::remote_transcription::transcribe(
+        &settings.remote_transcription,
+        crate::remote_transcription::RemoteRequest {
+            language: setup.language.intent(),
+            translate_to_english: settings.translate_to_english,
+        },
+        audio,
+    )?;
+    Ok(RunOutcome {
+        setup,
+        text,
+        model_detected_language: None,
+    })
+}
+
+fn remote_setup(settings: &AppSettings) -> RunSetup {
+    let language = match settings.selected_language.as_str() {
+        "auto" => LanguageDecision {
+            language: None,
+            source: LanguageSource::Model,
+        },
+        code => LanguageDecision {
+            language: Some(code.to_string()),
+            source: LanguageSource::Selected,
+        },
+    };
+    RunSetup {
+        run_options: RunOptions::default(),
+        applied_language_hint: language.language.clone(),
+        languages: Vec::new(),
+        output_was_translated: settings.translate_to_english,
+        language,
     }
 }
 

@@ -628,6 +628,15 @@
         "title": "긴 오디오 분할",
         "description": "전사하기 전에 긴 녹음을 쉬는 구간에서 나눕니다. 일반적으로 전사 성능이 향상됩니다. 파일 전사와 긴 재전사는 항상 나누어 처리됩니다."
       },
+      "remoteTranscription": {
+        "title": "T3 Code 서버",
+        "description": "이 컴퓨터에서 모델을 불러오는 대신 녹음을 T3 Code 서버로 보냅니다. 이 모드에서는 실시간 미리보기가 꺼집니다.",
+        "urlLabel": "서버 주소",
+        "urlHelp": "포트를 포함한 T3 Code 서버 주소입니다.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "액세스 토큰",
+        "tokenHelp": "서버에서 다음 명령으로 만드세요: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "자동을 내 언어로 제한",
         "description": "자동이 작은 언어 감지기를 사용해 선호 언어 중에서만 고릅니다. 자동이 사용하지 않는 언어를 계속 고르면 켜세요",

@@ -628,6 +628,15 @@
         "title": "Suddivisione dell'audio lungo",
         "description": "Suddivide le registrazioni lunghe in corrispondenza delle pause prima della trascrizione, il che di solito migliora le prestazioni della trascrizione. I file trascritti e le ri-trascrizioni lunghe vengono sempre suddivisi."
       },
+      "remoteTranscription": {
+        "title": "Server T3 Code",
+        "description": "Invia le registrazioni a un server T3 Code invece di caricare un modello su questo computer. L'anteprima dal vivo è disattivata in questa modalità.",
+        "urlLabel": "Indirizzo del server",
+        "urlHelp": "Indirizzo del server T3 Code, porta inclusa.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Token di accesso",
+        "tokenHelp": "Crealo sul server con: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Limita Automatico alle mie lingue",
         "description": "Automatico sceglie solo tra le tue lingue preferite, usando un piccolo rilevatore di lingua. Attivalo se Automatico continua a scegliere una lingua che non parli",

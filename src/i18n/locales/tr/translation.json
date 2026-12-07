@@ -628,6 +628,15 @@
         "title": "Uzun Sesi Bölme",
         "description": "Uzun kayıtları yazıya dökmeden önce duraklamalardan böler; bu genellikle yazıya dökme performansını artırır. Yazıya dökülen dosyalar ve uzun yeniden transkripsiyonlar her zaman bölünür."
       },
+      "remoteTranscription": {
+        "title": "T3 Code Sunucusu",
+        "description": "Kayıtları bu bilgisayarda model yüklemek yerine bir T3 Code sunucusuna gönderir. Bu modda canlı önizleme kapalıdır.",
+        "urlLabel": "Sunucu Adresi",
+        "urlHelp": "Port dahil T3 Code sunucusunun adresi.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Erişim Belirteci",
+        "tokenHelp": "Sunucuda şu komutla oluşturun: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Otomatik'i dillerimle sınırla",
         "description": "Otomatik, küçük bir dil algılayıcı kullanarak yalnızca tercih ettiğiniz diller arasından seçer. Otomatik konuşmadığınız bir dili seçip duruyorsa bunu açın",

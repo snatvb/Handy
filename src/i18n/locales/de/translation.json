@@ -628,6 +628,15 @@
         "title": "Lange Aufnahmen aufteilen",
         "description": "Teilt lange Aufnahmen vor der Transkription an Sprechpausen auf, was die Transkription in der Regel verbessert. Transkribierte Dateien und lange erneute Transkriptionen werden immer aufgeteilt."
       },
+      "remoteTranscription": {
+        "title": "T3-Code-Server",
+        "description": "Aufnahmen an einen T3-Code-Server senden, statt ein Modell auf diesem Computer zu laden. Die Live-Vorschau ist in diesem Modus aus.",
+        "urlLabel": "Serveradresse",
+        "urlHelp": "Adresse des T3-Code-Servers inklusive Port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Zugriffstoken",
+        "tokenHelp": "Erstelle eines auf dem Server mit: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Automatisch auf meine Sprachen beschränken",
         "description": "Automatisch wählt nur aus deinen bevorzugten Sprachen, mithilfe einer kleinen Spracherkennung. Schalte das ein, wenn Automatisch immer wieder eine Sprache wählt, die du nicht sprichst",

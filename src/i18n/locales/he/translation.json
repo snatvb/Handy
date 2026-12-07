@@ -628,6 +628,15 @@
         "title": "פיצול שמע ארוך",
         "description": "מפצל הקלטות ארוכות בהפסקות לפני התמלול, מה שבדרך כלל משפר את איכות התמלול. קבצים מתומללים ותמלולים חוזרים ארוכים מפוצלים תמיד."
       },
+      "remoteTranscription": {
+        "title": "שרת T3 Code",
+        "description": "שליחת הקלטות לשרת T3 Code במקום טעינת מודל במחשב הזה. תצוגה מקדימה חיה כבויה במצב זה.",
+        "urlLabel": "כתובת השרת",
+        "urlHelp": "כתובת שרת T3 Code כולל הפורט.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "אסימון גישה",
+        "tokenHelp": "צרו אחד בשרת עם: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "הגבלת אוטומטי לשפות שלי",
         "description": "אוטומטי בוחר רק מתוך השפות המועדפות שלך, בעזרת גלאי שפה קטן. כדאי להפעיל אם אוטומטי ממשיך לבחור שפה שאינך מדבר",

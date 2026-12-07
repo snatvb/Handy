@@ -628,6 +628,15 @@
         "title": "Long Audio Chunking",
         "description": "Splits long recordings at pauses before transcribing, which typically improves transcription performance. Transcribed files and long re-transcriptions are always split."
       },
+      "remoteTranscription": {
+        "title": "T3 Code Server",
+        "description": "Send recordings to a T3 Code server instead of loading a model on this computer. Live preview is off in this mode.",
+        "urlLabel": "Server Address",
+        "urlHelp": "Address of the T3 Code server, including the port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Access Token",
+        "tokenHelp": "Create one on the server with: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Limit Auto to My Languages",
         "description": "Auto only picks from your preferred languages, using a small language detector. Turn this on if Auto keeps choosing a language you don't speak",

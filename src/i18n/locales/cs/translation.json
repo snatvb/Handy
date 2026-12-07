@@ -628,6 +628,15 @@
         "title": "Dělení dlouhého zvuku",
         "description": "Před přepisem rozdělí dlouhé nahrávky v pauzách, což obvykle zlepšuje kvalitu přepisu. Přepisované soubory a dlouhé opakované přepisy se rozdělují vždy."
       },
+      "remoteTranscription": {
+        "title": "Server T3 Code",
+        "description": "Odesílat nahrávky na server T3 Code místo načítání modelu v tomto počítači. Živý náhled je v tomto režimu vypnutý.",
+        "urlLabel": "Adresa serveru",
+        "urlHelp": "Adresa serveru T3 Code včetně portu.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Přístupový token",
+        "tokenHelp": "Vytvořte ho na serveru příkazem: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "Omezit Automaticky na mé jazyky",
         "description": "Automaticky vybírá jen z vašich preferovaných jazyků pomocí malého detektoru jazyka. Zapněte to, pokud Automaticky stále volí jazyk, kterým nemluvíte",

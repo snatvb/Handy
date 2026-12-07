@@ -628,6 +628,15 @@
         "title": "長い音声の分割",
         "description": "文字起こしの前に長い録音を無音部分で分割します。通常、文字起こしの精度が向上します。ファイルの文字起こしと長い再文字起こしは常に分割されます。"
       },
+      "remoteTranscription": {
+        "title": "T3 Code サーバー",
+        "description": "このコンピューターでモデルを読み込む代わりに、録音を T3 Code サーバーへ送信します。このモードではライブプレビューはオフです。",
+        "urlLabel": "サーバーアドレス",
+        "urlHelp": "ポートを含む T3 Code サーバーのアドレス。",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "アクセストークン",
+        "tokenHelp": "サーバーで次のコマンドで作成します: t3 auth session issue --scope orchestration:operate --token-only"
+      },
       "languageDetection": {
         "title": "自動を自分の言語に限定",
         "description": "自動は小さな言語検出を使い、優先言語の中からだけ選びます。自動が話していない言語を選び続ける場合はオンにしてください",
