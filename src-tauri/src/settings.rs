@@ -464,6 +464,29 @@ impl fmt::Debug for RemoteTranscription {
     }
 }
 
+/// Lets other devices transcribe on this machine's model.
+#[derive(Clone, Default, PartialEq, Eq, Serialize, Deserialize, Type)]
+pub struct TranscriptionServer {
+    pub enabled: bool,
+    pub token: String,
+}
+
+impl fmt::Debug for TranscriptionServer {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.debug_struct("TranscriptionServer")
+            .field("enabled", &self.enabled)
+            .field(
+                "token",
+                &if self.token.is_empty() {
+                    ""
+                } else {
+                    "[REDACTED]"
+                },
+            )
+            .finish()
+    }
+}
+
 #[derive(Clone, Serialize, Deserialize, Type)]
 #[serde(transparent)]
 pub(crate) struct SecretMap(HashMap<String, String>);
@@ -666,6 +689,8 @@ pub struct AppSettings {
     pub long_form_chunking: bool,
     #[serde(default)]
     pub remote_transcription: RemoteTranscription,
+    #[serde(default)]
+    pub transcription_server: TranscriptionServer,
     #[serde(default)]
     pub language_detection: LanguageDetectionMode,
     /// Seconds of speech the language detector hears (debug). Read through
@@ -1214,6 +1239,7 @@ pub fn get_default_settings() -> AppSettings {
         vad_backend: VadBackend::default(),
         long_form_chunking: default_long_form_chunking(),
         remote_transcription: RemoteTranscription::default(),
+        transcription_server: TranscriptionServer::default(),
         language_detection: LanguageDetectionMode::default(),
         language_detection_window_secs: default_language_detection_window_secs(),
         overlay_style: default_overlay_style(),

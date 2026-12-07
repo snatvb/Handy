@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Torna a cercar",
         "tooltip": "Torna a cercar models afegits a la carpeta de models o a la memòria cau de Hugging Face des de fora del Handy"
+      },
+      "source": {
+        "local": "Aquest ordinador",
+        "remote": "Un altre ordinador"
+      },
+      "serve": {
+        "title": "Comparteix amb altres dispositius",
+        "description": "Altres ordinadors poden transcriure amb el model d'aquest ordinador. Dóna'ls l'adreça i el testimoni següents.",
+        "address": "Adreça",
+        "addressHelp": "Si l'altre ordinador no troba aquest nom, utilitza el nom de Tailscale o la IP d'aquest ordinador.",
+        "token": "Testimoni d'accés",
+        "tokenHelp": "Enganxa'l a l'altre ordinador. Qualsevol persona que el tingui pot fer servir el model d'aquest ordinador.",
+        "failed": "No s'ha pogut iniciar el servidor: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Adreça del servidor",
+        "urlHelp": "Adreça del servidor T3 Code, amb el port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Testimoni d'accés",
+        "tokenHelp": "Copia'l del Handy que fa de servidor (Models → Aquest ordinador). Per a T3 Code, crea'n un amb: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Comprova",
+        "checking": "Comprovant…",
+        "handy": "Handy respon, model: {{model}}",
+        "handyNoModel": "Handy respon, cap model seleccionat",
+        "t3": "T3 Code respon",
+        "unauthorized": "Testimoni d'accés incorrecte",
+        "unreachable": "No es pot arribar al servidor: {{error}}",
+        "note": "El model es tria al servidor. No hi ha text en directe durant l'enregistrament."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Divisió d'àudio llarg",
         "description": "Divideix els enregistraments llargs a les pauses abans de transcriure'ls, cosa que normalment millora el rendiment de la transcripció. Els fitxers transcrits i les retranscripcions llargues sempre es divideixen."
-      },
-      "remoteTranscription": {
-        "title": "Servidor T3 Code",
-        "description": "Envia les gravacions a un servidor T3 Code en lloc de carregar un model en aquest ordinador. La previsualització en directe està desactivada en aquest mode.",
-        "urlLabel": "Adreça del servidor",
-        "urlHelp": "Adreça del servidor T3 Code, amb el port.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Testimoni d'accés",
-        "tokenHelp": "Crea'l al servidor amb: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Limita Automàtica als meus idiomes",

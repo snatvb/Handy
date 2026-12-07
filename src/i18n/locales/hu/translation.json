@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Újrakeresés",
         "tooltip": "A modellek mappájába vagy a Hugging Face gyorsítótárába a Handyn kívül hozzáadott modellek keresése"
+      },
+      "source": {
+        "local": "Ez a számítógép",
+        "remote": "Másik számítógép"
+      },
+      "serve": {
+        "title": "Megosztás más eszközökkel",
+        "description": "Más számítógépek átírhatják a beszédet ennek a számítógépnek a modelljével. Adja meg nekik az alábbi címet és tokent.",
+        "address": "Cím",
+        "addressHelp": "Ha a másik számítógép nem találja ezt a nevet, használja inkább ennek a számítógépnek a Tailscale-nevét vagy IP-címét.",
+        "token": "Hozzáférési token",
+        "tokenHelp": "Illessze be a másik számítógépen. Bárki, akinél megvan, használhatja ennek a számítógépnek a modelljét.",
+        "failed": "A szervert nem sikerült elindítani: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Szervercím",
+        "urlHelp": "A T3 Code-szerver címe a porttal együtt.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Hozzáférési token",
+        "tokenHelp": "Másolja ki a szolgáltató Handyből (Modellek → Ez a számítógép). T3 Code-hoz hozzon létre egyet ezzel: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Ellenőrzés",
+        "checking": "Ellenőrzés…",
+        "handy": "A Handy válaszol, modell: {{model}}",
+        "handyNoModel": "A Handy válaszol, nincs kiválasztott modell",
+        "t3": "A T3 Code válaszol",
+        "unauthorized": "Hibás hozzáférési token",
+        "unreachable": "A szerver nem érhető el: {{error}}",
+        "note": "A modellt a szerveren kell kiválasztani. Felvétel közben nincs élő szöveg."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Hosszú felvételek darabolása",
         "description": "Az átírás előtt a hosszú felvételeket a szüneteknél darabokra bontja, ami általában jobb átírást eredményez. A fájlok átírását és a hosszú újraátírásokat mindig darabolja."
-      },
-      "remoteTranscription": {
-        "title": "T3 Code-szerver",
-        "description": "A felvételek küldése egy T3 Code-szerverre ahelyett, hogy ezen a gépen töltődne be modell. Ebben a módban az élő előnézet ki van kapcsolva.",
-        "urlLabel": "Szervercím",
-        "urlHelp": "A T3 Code-szerver címe a porttal együtt.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Hozzáférési token",
-        "tokenHelp": "Hozd létre a szerveren ezzel: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Automatikus mód korlátozása a nyelveimre",

@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Riscansiona",
         "tooltip": "Riscansiona per trovare modelli aggiunti alla cartella dei modelli o alla cache di Hugging Face al di fuori di Handy"
+      },
+      "source": {
+        "local": "Questo computer",
+        "remote": "Un altro computer"
+      },
+      "serve": {
+        "title": "Condividi con altri dispositivi",
+        "description": "Altri computer possono trascrivere con il modello di questo computer. Dai loro l'indirizzo e il token qui sotto.",
+        "address": "Indirizzo",
+        "addressHelp": "Se l'altro computer non trova questo nome, usa invece il nome Tailscale o l'IP di questo computer.",
+        "token": "Token di accesso",
+        "tokenHelp": "Incollalo sull'altro computer. Chiunque lo abbia può usare il modello di questo computer.",
+        "failed": "Impossibile avviare il server: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Indirizzo del server",
+        "urlHelp": "Indirizzo del server T3 Code, porta inclusa.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Token di accesso",
+        "tokenHelp": "Copialo dall'Handy che fa da server (Modelli → Questo computer). Per T3 Code, creane uno con: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Verifica",
+        "checking": "Verifica in corso…",
+        "handy": "Handy risponde, modello: {{model}}",
+        "handyNoModel": "Handy risponde, nessun modello selezionato",
+        "t3": "T3 Code risponde",
+        "unauthorized": "Token di accesso errato",
+        "unreachable": "Impossibile raggiungere il server: {{error}}",
+        "note": "Il modello viene scelto sul server. Non c'è testo in tempo reale durante la registrazione."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Suddivisione dell'audio lungo",
         "description": "Suddivide le registrazioni lunghe in corrispondenza delle pause prima della trascrizione, il che di solito migliora le prestazioni della trascrizione. I file trascritti e le ri-trascrizioni lunghe vengono sempre suddivisi."
-      },
-      "remoteTranscription": {
-        "title": "Server T3 Code",
-        "description": "Invia le registrazioni a un server T3 Code invece di caricare un modello su questo computer. L'anteprima dal vivo è disattivata in questa modalità.",
-        "urlLabel": "Indirizzo del server",
-        "urlHelp": "Indirizzo del server T3 Code, porta inclusa.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Token di accesso",
-        "tokenHelp": "Crealo sul server con: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Limita Automatico alle mie lingue",

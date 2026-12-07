@@ -448,6 +448,34 @@
       "rescan": {
         "label": "סריקה מחדש",
         "tooltip": "סריקה מחדש לאיתור מודלים שנוספו לתיקיית המודלים או למטמון של Hugging Face מחוץ ל-Handy"
+      },
+      "source": {
+        "local": "המחשב הזה",
+        "remote": "מחשב אחר"
+      },
+      "serve": {
+        "title": "שיתוף עם מכשירים אחרים",
+        "description": "מחשבים אחרים יכולים לתמלל באמצעות המודל של המחשב הזה. תנו להם את הכתובת והאסימון שלהלן.",
+        "address": "כתובת",
+        "addressHelp": "אם המחשב השני לא מוצא את השם הזה, השתמשו במקום זאת בשם ה-Tailscale או בכתובת ה-IP של המחשב הזה.",
+        "token": "אסימון גישה",
+        "tokenHelp": "הדביקו אותו במחשב השני. כל מי שמחזיק בו יכול להשתמש במודל של המחשב הזה.",
+        "failed": "לא ניתן להפעיל את השרת: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "כתובת השרת",
+        "urlHelp": "כתובת שרת T3 Code כולל הפורט.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "אסימון גישה",
+        "tokenHelp": "העתיקו אותו מ-Handy שמשמש כשרת (מודלים ← המחשב הזה). עבור T3 Code, צרו אחד באמצעות: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "בדיקה",
+        "checking": "בודק…",
+        "handy": "Handy משיב, מודל: {{model}}",
+        "handyNoModel": "Handy משיב, לא נבחר מודל",
+        "t3": "T3 Code משיב",
+        "unauthorized": "אסימון גישה שגוי",
+        "unreachable": "לא ניתן להגיע לשרת: {{error}}",
+        "note": "המודל נבחר בשרת. אין טקסט חי בזמן ההקלטה."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "פיצול שמע ארוך",
         "description": "מפצל הקלטות ארוכות בהפסקות לפני התמלול, מה שבדרך כלל משפר את איכות התמלול. קבצים מתומללים ותמלולים חוזרים ארוכים מפוצלים תמיד."
-      },
-      "remoteTranscription": {
-        "title": "שרת T3 Code",
-        "description": "שליחת הקלטות לשרת T3 Code במקום טעינת מודל במחשב הזה. תצוגה מקדימה חיה כבויה במצב זה.",
-        "urlLabel": "כתובת השרת",
-        "urlHelp": "כתובת שרת T3 Code כולל הפורט.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "אסימון גישה",
-        "tokenHelp": "צרו אחד בשרת עם: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "הגבלת אוטומטי לשפות שלי",

@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Søg igen",
         "tooltip": "Søg igen efter modeller, der er tilføjet til modelmappen eller Hugging Face-cachen uden for Handy"
+      },
+      "source": {
+        "local": "Denne computer",
+        "remote": "En anden computer"
+      },
+      "serve": {
+        "title": "Del med andre enheder",
+        "description": "Andre computere kan transskribere med denne computers model. Giv dem adressen og tokenet nedenfor.",
+        "address": "Adresse",
+        "addressHelp": "Hvis den anden computer ikke kan finde dette navn, så brug denne computers Tailscale-navn eller IP-adresse i stedet.",
+        "token": "Adgangstoken",
+        "tokenHelp": "Indsæt det på den anden computer. Alle, der har det, kan bruge denne computers model.",
+        "failed": "Serveren kunne ikke startes: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Serveradresse",
+        "urlHelp": "Adressen på T3 Code-serveren inklusive port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Adgangstoken",
+        "tokenHelp": "Kopiér det fra den Handy, der fungerer som server (Modeller → Denne computer). Til T3 Code kan du oprette et med: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Tjek",
+        "checking": "Tjekker…",
+        "handy": "Handy svarer, model: {{model}}",
+        "handyNoModel": "Handy svarer, ingen model valgt",
+        "t3": "T3 Code svarer",
+        "unauthorized": "Forkert adgangstoken",
+        "unreachable": "Kan ikke nå serveren: {{error}}",
+        "note": "Modellen vælges på serveren. Der er ingen live tekst under optagelse."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Opdeling af lang lyd",
         "description": "Deler lange optagelser ved pauser før transskribering, hvilket typisk forbedrer transskriptionen. Transskriberede filer og lange gentransskriberinger deles altid."
-      },
-      "remoteTranscription": {
-        "title": "T3 Code-server",
-        "description": "Send optagelser til en T3 Code-server i stedet for at indlæse en model på denne computer. Live-forhåndsvisning er slået fra i denne tilstand.",
-        "urlLabel": "Serveradresse",
-        "urlHelp": "Adressen på T3 Code-serveren inklusive port.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Adgangstoken",
-        "tokenHelp": "Opret et på serveren med: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Begræns Automatisk til mine sprog",

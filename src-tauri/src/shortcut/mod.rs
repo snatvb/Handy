@@ -1677,7 +1677,39 @@ pub fn change_remote_transcription_setting(
     let mut settings = settings::get_settings(&app);
     settings.remote_transcription = remote;
     settings::write_settings(&app, settings);
+    crate::remote_transcription::server::sync(&app);
     Ok(())
+}
+
+#[tauri::command]
+#[specta::specta]
+pub fn change_transcription_server_setting(app: AppHandle, enabled: bool) -> Result<(), String> {
+    let mut settings = settings::get_settings(&app);
+    if enabled && settings.transcription_server.token.is_empty() {
+        settings.transcription_server.token =
+            crate::remote_transcription::server::new_token().map_err(|e| e.to_string())?;
+    }
+    settings.transcription_server.enabled = enabled;
+    settings::write_settings(&app, settings);
+    crate::remote_transcription::server::sync(&app);
+    Ok(())
+}
+
+#[tauri::command]
+#[specta::specta]
+pub fn get_transcription_server_info(
+    app: AppHandle,
+) -> crate::remote_transcription::server::ServerInfo {
+    crate::remote_transcription::server::info(&app)
+}
+
+#[tauri::command]
+#[specta::specta]
+pub async fn check_remote_transcription(
+    url: String,
+    token: String,
+) -> crate::remote_transcription::ServerCheck {
+    crate::remote_transcription::check(&url, &token).await
 }
 
 #[tauri::command]

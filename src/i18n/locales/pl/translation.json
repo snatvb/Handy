@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Skanuj ponownie",
         "tooltip": "Skanuj ponownie w poszukiwaniu modeli dodanych do folderu modeli lub pamięci podręcznej Hugging Face poza Handy"
+      },
+      "source": {
+        "local": "Ten komputer",
+        "remote": "Inny komputer"
+      },
+      "serve": {
+        "title": "Udostępnij innym urządzeniom",
+        "description": "Inne komputery mogą transkrybować za pomocą modelu z tego komputera. Podaj im adres i token poniżej.",
+        "address": "Adres",
+        "addressHelp": "Jeśli drugi komputer nie może znaleźć tej nazwy, użyj zamiast niej nazwy Tailscale lub adresu IP tego komputera.",
+        "token": "Token dostępu",
+        "tokenHelp": "Wklej go na drugim komputerze. Każdy, kto go ma, może używać modelu z tego komputera.",
+        "failed": "Nie udało się uruchomić serwera: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Adres serwera",
+        "urlHelp": "Adres serwera T3 Code wraz z portem.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Token dostępu",
+        "tokenHelp": "Skopiuj go z Handy działającego jako serwer (Modele → Ten komputer). Dla T3 Code utwórz go poleceniem: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Sprawdź",
+        "checking": "Sprawdzanie…",
+        "handy": "Handy odpowiada, model: {{model}}",
+        "handyNoModel": "Handy odpowiada, nie wybrano modelu",
+        "t3": "T3 Code odpowiada",
+        "unauthorized": "Nieprawidłowy token dostępu",
+        "unreachable": "Nie można połączyć się z serwerem: {{error}}",
+        "note": "Model wybiera się na serwerze. Podczas nagrywania nie ma tekstu na żywo."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Dzielenie długich nagrań",
         "description": "Dzieli długie nagrania w miejscach pauz przed transkrypcją, co zwykle poprawia jakość transkrypcji. Transkrybowane pliki i długie ponowne transkrypcje są zawsze dzielone."
-      },
-      "remoteTranscription": {
-        "title": "Serwer T3 Code",
-        "description": "Wysyłaj nagrania na serwer T3 Code zamiast ładować model na tym komputerze. Podgląd na żywo jest w tym trybie wyłączony.",
-        "urlLabel": "Adres serwera",
-        "urlHelp": "Adres serwera T3 Code wraz z portem.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Token dostępu",
-        "tokenHelp": "Utwórz go na serwerze poleceniem: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Ogranicz tryb automatyczny do moich języków",

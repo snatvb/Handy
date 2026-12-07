@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Neu scannen",
         "tooltip": "Erneut nach Modellen scannen, die außerhalb von Handy zum Modellordner oder Hugging-Face-Cache hinzugefügt wurden"
+      },
+      "source": {
+        "local": "Dieser Computer",
+        "remote": "Anderer Computer"
+      },
+      "serve": {
+        "title": "Mit anderen Geräten teilen",
+        "description": "Andere Computer können mit dem Modell dieses Computers transkribieren. Geben Sie ihnen die Adresse und das Token unten.",
+        "address": "Adresse",
+        "addressHelp": "Wenn der andere Computer diesen Namen nicht findet, verwenden Sie stattdessen den Tailscale-Namen oder die IP-Adresse dieses Computers.",
+        "token": "Zugriffstoken",
+        "tokenHelp": "Fügen Sie es auf dem anderen Computer ein. Jeder mit diesem Token kann das Modell dieses Computers nutzen.",
+        "failed": "Server konnte nicht gestartet werden: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Serveradresse",
+        "urlHelp": "Adresse des T3-Code-Servers inklusive Port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Zugriffstoken",
+        "tokenHelp": "Kopieren Sie es vom bereitstellenden Handy (Modelle → Dieser Computer). Für T3 Code erstellen Sie eines mit: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Prüfen",
+        "checking": "Wird geprüft…",
+        "handy": "Handy antwortet, Modell: {{model}}",
+        "handyNoModel": "Handy antwortet, kein Modell ausgewählt",
+        "t3": "T3 Code antwortet",
+        "unauthorized": "Falsches Zugriffstoken",
+        "unreachable": "Server nicht erreichbar: {{error}}",
+        "note": "Das Modell wird auf dem Server gewählt. Während der Aufnahme gibt es keinen Live-Text."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Lange Aufnahmen aufteilen",
         "description": "Teilt lange Aufnahmen vor der Transkription an Sprechpausen auf, was die Transkription in der Regel verbessert. Transkribierte Dateien und lange erneute Transkriptionen werden immer aufgeteilt."
-      },
-      "remoteTranscription": {
-        "title": "T3-Code-Server",
-        "description": "Aufnahmen an einen T3-Code-Server senden, statt ein Modell auf diesem Computer zu laden. Die Live-Vorschau ist in diesem Modus aus.",
-        "urlLabel": "Serveradresse",
-        "urlHelp": "Adresse des T3-Code-Servers inklusive Port.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Zugriffstoken",
-        "tokenHelp": "Erstelle eines auf dem Server mit: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Automatisch auf meine Sprachen beschränken",

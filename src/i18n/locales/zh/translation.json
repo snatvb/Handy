@@ -448,6 +448,34 @@
       "rescan": {
         "label": "重新扫描",
         "tooltip": "重新扫描在 Handy 之外添加到模型文件夹或 Hugging Face 缓存中的模型"
+      },
+      "source": {
+        "local": "本机",
+        "remote": "另一台电脑"
+      },
+      "serve": {
+        "title": "与其他设备共享",
+        "description": "其他电脑可以使用这台电脑的模型进行转录。请把下面的地址和令牌给它们。",
+        "address": "地址",
+        "addressHelp": "如果另一台电脑找不到这个名称，请改用这台电脑的 Tailscale 名称或 IP。",
+        "token": "访问令牌",
+        "tokenHelp": "粘贴到另一台电脑上。任何拥有它的人都可以使用这台电脑的模型。",
+        "failed": "无法启动服务器：{{error}}"
+      },
+      "remote": {
+        "urlLabel": "服务器地址",
+        "urlHelp": "T3 Code 服务器地址，包含端口。",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "访问令牌",
+        "tokenHelp": "从提供服务的 Handy 中复制（模型 → 本机）。对于 T3 Code，请用以下命令创建：t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "检查",
+        "checking": "检查中…",
+        "handy": "Handy 已响应，模型：{{model}}",
+        "handyNoModel": "Handy 已响应，未选择模型",
+        "t3": "T3 Code 已响应",
+        "unauthorized": "访问令牌错误",
+        "unreachable": "无法连接到服务器：{{error}}",
+        "note": "模型在服务器上选择。录音时没有实时文字。"
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "长音频分段",
         "description": "在转录前按停顿处将长录音分段，通常可以提升转录效果。转录文件与较长的重新转录始终会分段。"
-      },
-      "remoteTranscription": {
-        "title": "T3 Code 服务器",
-        "description": "将录音发送到 T3 Code 服务器，而不是在本机加载模型。此模式下实时预览关闭。",
-        "urlLabel": "服务器地址",
-        "urlHelp": "T3 Code 服务器地址，包含端口。",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "访问令牌",
-        "tokenHelp": "在服务器上用以下命令创建： t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "将自动模式限制为我的语言",

@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Quét lại",
         "tooltip": "Quét lại các mô hình được thêm vào thư mục mô hình hoặc bộ nhớ đệm Hugging Face bên ngoài Handy"
+      },
+      "source": {
+        "local": "Máy tính này",
+        "remote": "Máy tính khác"
+      },
+      "serve": {
+        "title": "Chia sẻ với thiết bị khác",
+        "description": "Các máy tính khác có thể chuyển giọng nói thành văn bản bằng mô hình của máy tính này. Hãy đưa cho họ địa chỉ và mã truy cập bên dưới.",
+        "address": "Địa chỉ",
+        "addressHelp": "Nếu máy tính kia không tìm thấy tên này, hãy dùng tên Tailscale hoặc IP của máy tính này.",
+        "token": "Mã truy cập",
+        "tokenHelp": "Dán vào máy tính kia. Bất kỳ ai có mã này đều có thể dùng mô hình của máy tính này.",
+        "failed": "Không thể khởi động máy chủ: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Địa chỉ máy chủ",
+        "urlHelp": "Địa chỉ máy chủ T3 Code, kèm cổng.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Mã truy cập",
+        "tokenHelp": "Sao chép từ Handy đang làm máy chủ (Mô hình → Máy tính này). Với T3 Code, hãy tạo bằng lệnh: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Kiểm tra",
+        "checking": "Đang kiểm tra…",
+        "handy": "Handy phản hồi, mô hình: {{model}}",
+        "handyNoModel": "Handy phản hồi, chưa chọn mô hình",
+        "t3": "T3 Code phản hồi",
+        "unauthorized": "Mã truy cập sai",
+        "unreachable": "Không thể kết nối đến máy chủ: {{error}}",
+        "note": "Mô hình được chọn trên máy chủ. Không có văn bản trực tiếp khi đang ghi âm."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Chia nhỏ âm thanh dài",
         "description": "Chia các bản ghi dài tại các khoảng ngắt trước khi chuyển thành văn bản, điều này thường cải thiện hiệu quả chuyển văn bản. Tệp được chép lời và các lần phiên âm lại dài luôn được chia nhỏ."
-      },
-      "remoteTranscription": {
-        "title": "Máy chủ T3 Code",
-        "description": "Gửi bản ghi đến máy chủ T3 Code thay vì tải mô hình trên máy tính này. Xem trước trực tiếp bị tắt ở chế độ này.",
-        "urlLabel": "Địa chỉ máy chủ",
-        "urlHelp": "Địa chỉ máy chủ T3 Code, kèm cổng.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Mã truy cập",
-        "tokenHelp": "Tạo trên máy chủ bằng lệnh: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Giới hạn Tự động trong ngôn ngữ của tôi",

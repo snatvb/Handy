@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Rescan",
         "tooltip": "Rescan for models added to the models folder or Hugging Face cache outside Handy"
+      },
+      "source": {
+        "local": "This Computer",
+        "remote": "Another Computer"
+      },
+      "serve": {
+        "title": "Share With Other Devices",
+        "description": "Other computers can transcribe on this computer's model. Give them the address and token below.",
+        "address": "Address",
+        "addressHelp": "If the other computer can't find this name, use this computer's Tailscale name or IP instead.",
+        "token": "Access Token",
+        "tokenHelp": "Paste it on the other computer. Anyone with it can use this computer's model.",
+        "failed": "Couldn't start the server: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Server Address",
+        "urlHelp": "Address of the T3 Code server, including the port.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Access Token",
+        "tokenHelp": "Copy it from the serving Handy (Models → This Computer). For T3 Code, create one with: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Check",
+        "checking": "Checking…",
+        "handy": "Handy answers, model: {{model}}",
+        "handyNoModel": "Handy answers, no model selected",
+        "t3": "T3 Code answers",
+        "unauthorized": "Wrong access token",
+        "unreachable": "Can't reach the server: {{error}}",
+        "note": "The model is chosen on the server. There's no live text while recording."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Long Audio Chunking",
         "description": "Splits long recordings at pauses before transcribing, which typically improves transcription performance. Transcribed files and long re-transcriptions are always split."
-      },
-      "remoteTranscription": {
-        "title": "T3 Code Server",
-        "description": "Send recordings to a T3 Code server instead of loading a model on this computer. Live preview is off in this mode.",
-        "urlLabel": "Server Address",
-        "urlHelp": "Address of the T3 Code server, including the port.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Access Token",
-        "tokenHelp": "Create one on the server with: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Limit Auto to My Languages",

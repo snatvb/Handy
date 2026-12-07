@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Opnieuw scannen",
         "tooltip": "Scannen naar modellen die buiten Handy om zijn toegevoegd aan de modellenmap of Hugging Face-cache"
+      },
+      "source": {
+        "local": "Deze computer",
+        "remote": "Andere computer"
+      },
+      "serve": {
+        "title": "Delen met andere apparaten",
+        "description": "Andere computers kunnen transcriberen met het model van deze computer. Geef ze het adres en het token hieronder.",
+        "address": "Adres",
+        "addressHelp": "Als de andere computer deze naam niet kan vinden, gebruik dan de Tailscale-naam of het IP-adres van deze computer.",
+        "token": "Toegangstoken",
+        "tokenHelp": "Plak het op de andere computer. Iedereen die het heeft, kan het model van deze computer gebruiken.",
+        "failed": "De server kon niet starten: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Serveradres",
+        "urlHelp": "Adres van de T3 Code-server, inclusief poort.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Toegangstoken",
+        "tokenHelp": "Kopieer het van de serverende Handy (Modellen → Deze computer). Maak voor T3 Code er een aan met: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Controleren",
+        "checking": "Controleren…",
+        "handy": "Handy antwoordt, model: {{model}}",
+        "handyNoModel": "Handy antwoordt, geen model geselecteerd",
+        "t3": "T3 Code antwoordt",
+        "unauthorized": "Onjuist toegangstoken",
+        "unreachable": "De server is niet bereikbaar: {{error}}",
+        "note": "Het model wordt op de server gekozen. Tijdens het opnemen is er geen live tekst."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Lange audio opsplitsen",
         "description": "Splitst lange opnames bij pauzes op voordat ze worden getranscribeerd, wat de transcriptie doorgaans verbetert. Getranscribeerde bestanden en lange hertranscripties worden altijd opgesplitst."
-      },
-      "remoteTranscription": {
-        "title": "T3 Code-server",
-        "description": "Stuur opnames naar een T3 Code-server in plaats van een model op deze computer te laden. Live voorbeeld staat uit in deze modus.",
-        "urlLabel": "Serveradres",
-        "urlHelp": "Adres van de T3 Code-server, inclusief poort.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Toegangstoken",
-        "tokenHelp": "Maak er een aan op de server met: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Automatisch beperken tot mijn talen",

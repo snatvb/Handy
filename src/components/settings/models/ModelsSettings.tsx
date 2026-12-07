@@ -13,6 +13,8 @@ import RetiredModelsNotice from "./RetiredModelsNotice";
 import { ModelRow } from "./ModelRow";
 import { Legend } from "./Legend";
 import { useModelEntries } from "./modelEntries";
+import { RemoteServer, ServeToOthers, SourceTabs } from "./TranscriptionSource";
+import { useSettings } from "@/hooks/useSettings";
 
 /** Past this many models on disk, the rest fold under "Show N more". */
 const YOURS_LIMIT = 5;
@@ -53,6 +55,7 @@ export const ModelsSettings: React.FC<ModelsSettingsProps> = ({
   const { facts, lists } = useModelEntries();
   const { filters, setFilters, searching, matches } = useModelFilters();
   const [more, setMore] = useState(false);
+  const remote = useSettings().getSetting("remote_transcription")?.enabled;
 
   if (loading) {
     return (
@@ -151,31 +154,39 @@ export const ModelsSettings: React.FC<ModelsSettingsProps> = ({
           </button>
         )}
       </div>
-      <div className="mx-[12px] mb-[16px] flex-none empty:hidden">
-        <RetiredModelsNotice />
+      <div className="mx-[12px] mb-[16px] flex flex-none flex-col gap-[12px]">
+        <SourceTabs />
+        {remote ? <RemoteServer /> : <ServeToOthers />}
       </div>
-      <ModelTable
-        grading={facts}
-        filters={filters}
-        setFilters={setFilters}
-        // "Yours" always shows at rest; a search hides empty sections.
-        sections={sections.filter(
-          (s) => s.rows.length || (s.key === "yours" && !searching),
-        )}
-        renderRow={(e) => <ModelRow key={e.id} entry={e} />}
-        actionsHead={<Legend tier={facts.tier} />}
-        footer={
-          !searching &&
-          lists.untested.length > 0 && (
-            <Note>
-              {t("settings.models.untestedHidden", {
-                count: lists.untested.length,
-              })}
-            </Note>
-          )
-        }
-        thinEdge
-      />
+      {!remote && (
+        <>
+          <div className="mx-[12px] mb-[16px] flex-none empty:hidden">
+            <RetiredModelsNotice />
+          </div>
+          <ModelTable
+            grading={facts}
+            filters={filters}
+            setFilters={setFilters}
+            // "Yours" always shows at rest; a search hides empty sections.
+            sections={sections.filter(
+              (s) => s.rows.length || (s.key === "yours" && !searching),
+            )}
+            renderRow={(e) => <ModelRow key={e.id} entry={e} />}
+            actionsHead={<Legend tier={facts.tier} />}
+            footer={
+              !searching &&
+              lists.untested.length > 0 && (
+                <Note>
+                  {t("settings.models.untestedHidden", {
+                    count: lists.untested.length,
+                  })}
+                </Note>
+              )
+            }
+            thinEdge
+          />
+        </>
+      )}
     </div>
   );
 };

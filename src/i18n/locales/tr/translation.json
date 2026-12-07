@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Yeniden Tara",
         "tooltip": "Handy dışında modeller klasörüne veya Hugging Face önbelleğine eklenen modelleri yeniden tara"
+      },
+      "source": {
+        "local": "Bu Bilgisayar",
+        "remote": "Başka Bir Bilgisayar"
+      },
+      "serve": {
+        "title": "Diğer Cihazlarla Paylaş",
+        "description": "Diğer bilgisayarlar bu bilgisayarın modeliyle yazıya dökme yapabilir. Onlara aşağıdaki adresi ve belirteci verin.",
+        "address": "Adres",
+        "addressHelp": "Diğer bilgisayar bu adı bulamazsa, bunun yerine bu bilgisayarın Tailscale adını veya IP'sini kullanın.",
+        "token": "Erişim Belirteci",
+        "tokenHelp": "Diğer bilgisayara yapıştırın. Belirtece sahip olan herkes bu bilgisayarın modelini kullanabilir.",
+        "failed": "Sunucu başlatılamadı: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Sunucu Adresi",
+        "urlHelp": "Port dahil T3 Code sunucusunun adresi.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Erişim Belirteci",
+        "tokenHelp": "Sunucu olarak çalışan Handy'den kopyalayın (Modeller → Bu Bilgisayar). T3 Code için şu komutla oluşturun: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Denetle",
+        "checking": "Denetleniyor…",
+        "handy": "Handy yanıt veriyor, model: {{model}}",
+        "handyNoModel": "Handy yanıt veriyor, model seçilmedi",
+        "t3": "T3 Code yanıt veriyor",
+        "unauthorized": "Yanlış erişim belirteci",
+        "unreachable": "Sunucuya ulaşılamıyor: {{error}}",
+        "note": "Model sunucuda seçilir. Kayıt sırasında canlı metin gösterilmez."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Uzun Sesi Bölme",
         "description": "Uzun kayıtları yazıya dökmeden önce duraklamalardan böler; bu genellikle yazıya dökme performansını artırır. Yazıya dökülen dosyalar ve uzun yeniden transkripsiyonlar her zaman bölünür."
-      },
-      "remoteTranscription": {
-        "title": "T3 Code Sunucusu",
-        "description": "Kayıtları bu bilgisayarda model yüklemek yerine bir T3 Code sunucusuna gönderir. Bu modda canlı önizleme kapalıdır.",
-        "urlLabel": "Sunucu Adresi",
-        "urlHelp": "Port dahil T3 Code sunucusunun adresi.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Erişim Belirteci",
-        "tokenHelp": "Sunucuda şu komutla oluşturun: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Otomatik'i dillerimle sınırla",

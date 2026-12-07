@@ -13,6 +13,10 @@ async changeBinding(id: string, binding: string) : Promise<Result<BindingRespons
     else return { status: "error", error: e  as any };
 }
 },
+/**
+ * Transfer a shortcut only from the owners and binding values shown in the
+ * confirmation dialog. Newly introduced conflicts require another confirmation.
+ */
 async reassignBinding(id: string, binding: string, confirmedConflicts: ShortcutBinding[]) : Promise<Result<BindingResponse, string>> {
     try {
     return { status: "ok", data: await TAURI_INVOKE("reassign_binding", { id, binding, confirmedConflicts }) };
@@ -446,6 +450,20 @@ async changeRemoteTranscriptionSetting(remote: RemoteTranscription) : Promise<Re
     if(e instanceof Error) throw e;
     else return { status: "error", error: e  as any };
 }
+},
+async changeTranscriptionServerSetting(enabled: boolean) : Promise<Result<null, string>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("change_transcription_server_setting", { enabled }) };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+async getTranscriptionServerInfo() : Promise<ServerInfo> {
+    return await TAURI_INVOKE("get_transcription_server_info");
+},
+async checkRemoteTranscription(url: string, token: string) : Promise<ServerCheck> {
+    return await TAURI_INVOKE("check_remote_transcription", { url, token });
 },
 async changeVadBackendSetting(backend: VadBackend) : Promise<Result<null, string>> {
     try {
@@ -1205,7 +1223,7 @@ vad_backend?: VadBackend;
  * degrades on long audio. Independent of `vad_enabled`, which only
  * decides whether silence is dropped from recordings.
  */
-long_form_chunking?: boolean; remote_transcription?: RemoteTranscription; language_detection?: LanguageDetectionMode; 
+long_form_chunking?: boolean; remote_transcription?: RemoteTranscription; transcription_server?: TranscriptionServer; language_detection?: LanguageDetectionMode; 
 /**
  * Seconds of speech the language detector hears (debug). Read through
  * [`AppSettings::language_detection_window_samples`], which clamps it.
@@ -1286,7 +1304,7 @@ export type KeyboardDiagnosticReport = { secure_input_enabled: boolean; culprit_
  * Counts only — key identity is deliberately never captured.
  */
 key_down: number; key_up: number; flags_changed: number; mouse: number; duration_ms: number }
-export type KeyboardImplementation = "tauri" | "handy_keys" |
+export type KeyboardImplementation = "tauri" | "handy_keys" | 
 /**
  * No built-in global shortcuts; trigger Handy via CLI flags or signals
  * (e.g. from a Wayland compositor keybinding).
@@ -1513,6 +1531,11 @@ uncovered_bindings: string[];
  */
 recorder_blocked: boolean }
 /**
+ * Who answered at the configured address.
+ */
+export type ServerCheck = { kind: "handy"; model: string | null } | { kind: "t3_code" } | { kind: "unauthorized" } | { kind: "unreachable"; error: string }
+export type ServerInfo = { running: boolean; port: number; host: string; token: string; error: string | null }
+/**
  * How the transcribe shortcut's key events drive a recording.
  */
 export type ShortcutActivation = 
@@ -1611,6 +1634,10 @@ export type TranscriptionOutcome =
  * Transcribing or pasting failed.
  */
 "failed"
+/**
+ * Lets other devices transcribe on this machine's model.
+ */
+export type TranscriptionServer = { enabled: boolean; token: string }
 export type TypingTool = "auto" | "wtype" | "kwtype" | "dotool" | "ydotool" | "xdotool"
 export type VadBackend = "silero" | "earshot"
 export type WindowsMicrophonePermissionStatus = { supported: boolean; overall_access: PermissionAccess; device_access: PermissionAccess; app_access: PermissionAccess; desktop_app_access: PermissionAccess }

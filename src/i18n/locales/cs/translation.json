@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Znovu prohledat",
         "tooltip": "Znovu prohledat modely přidané do složky modelů nebo mezipaměti Hugging Face mimo Handy"
+      },
+      "source": {
+        "local": "Tento počítač",
+        "remote": "Jiný počítač"
+      },
+      "serve": {
+        "title": "Sdílet s dalšími zařízeními",
+        "description": "Jiné počítače mohou přepisovat řeč pomocí modelu tohoto počítače. Dejte jim níže uvedenou adresu a token.",
+        "address": "Adresa",
+        "addressHelp": "Pokud druhý počítač tento název nenajde, použijte místo něj název v Tailscale nebo IP adresu tohoto počítače.",
+        "token": "Přístupový token",
+        "tokenHelp": "Vložte ho na druhém počítači. Kdokoli, kdo ho má, může používat model tohoto počítače.",
+        "failed": "Server se nepodařilo spustit: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Adresa serveru",
+        "urlHelp": "Adresa serveru T3 Code včetně portu.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Přístupový token",
+        "tokenHelp": "Zkopírujte ho z Handy, který slouží jako server (Modely → Tento počítač). Pro T3 Code ho vytvořte příkazem: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Zkontrolovat",
+        "checking": "Kontroluji…",
+        "handy": "Handy odpovídá, model: {{model}}",
+        "handyNoModel": "Handy odpovídá, není vybrán žádný model",
+        "t3": "T3 Code odpovídá",
+        "unauthorized": "Nesprávný přístupový token",
+        "unreachable": "Server není dostupný: {{error}}",
+        "note": "Model se vybírá na serveru. Při nahrávání se nezobrazuje živý text."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Dělení dlouhého zvuku",
         "description": "Před přepisem rozdělí dlouhé nahrávky v pauzách, což obvykle zlepšuje kvalitu přepisu. Přepisované soubory a dlouhé opakované přepisy se rozdělují vždy."
-      },
-      "remoteTranscription": {
-        "title": "Server T3 Code",
-        "description": "Odesílat nahrávky na server T3 Code místo načítání modelu v tomto počítači. Živý náhled je v tomto režimu vypnutý.",
-        "urlLabel": "Adresa serveru",
-        "urlHelp": "Adresa serveru T3 Code včetně portu.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Přístupový token",
-        "tokenHelp": "Vytvořte ho na serveru příkazem: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Omezit Automaticky na mé jazyky",

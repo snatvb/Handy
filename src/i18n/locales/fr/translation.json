@@ -448,6 +448,34 @@
       "rescan": {
         "label": "Réanalyser",
         "tooltip": "Réanalyser pour détecter les modèles ajoutés au dossier des modèles ou au cache Hugging Face en dehors de Handy"
+      },
+      "source": {
+        "local": "Cet ordinateur",
+        "remote": "Un autre ordinateur"
+      },
+      "serve": {
+        "title": "Partager avec d'autres appareils",
+        "description": "D'autres ordinateurs peuvent transcrire avec le modèle de cet ordinateur. Donnez-leur l'adresse et le jeton ci-dessous.",
+        "address": "Adresse",
+        "addressHelp": "Si l'autre ordinateur ne trouve pas ce nom, utilisez plutôt le nom Tailscale ou l'IP de cet ordinateur.",
+        "token": "Jeton d'accès",
+        "tokenHelp": "Collez-le sur l'autre ordinateur. Toute personne qui l'a peut utiliser le modèle de cet ordinateur.",
+        "failed": "Impossible de démarrer le serveur : {{error}}"
+      },
+      "remote": {
+        "urlLabel": "Adresse du serveur",
+        "urlHelp": "Adresse du serveur T3 Code, port compris.",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "Jeton d'accès",
+        "tokenHelp": "Copiez-le depuis le Handy qui sert de serveur (Modèles → Cet ordinateur). Pour T3 Code, créez-en un avec : t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "Vérifier",
+        "checking": "Vérification…",
+        "handy": "Handy répond, modèle : {{model}}",
+        "handyNoModel": "Handy répond, aucun modèle sélectionné",
+        "t3": "T3 Code répond",
+        "unauthorized": "Jeton d'accès incorrect",
+        "unreachable": "Impossible de joindre le serveur : {{error}}",
+        "note": "Le modèle est choisi sur le serveur. Pas de texte en direct pendant l'enregistrement."
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "Découpage des longs enregistrements",
         "description": "Découpe les longs enregistrements aux pauses avant la transcription, ce qui améliore généralement la qualité de la transcription. Les fichiers transcrits et les longues re-transcriptions sont toujours découpés."
-      },
-      "remoteTranscription": {
-        "title": "Serveur T3 Code",
-        "description": "Envoyer les enregistrements à un serveur T3 Code au lieu de charger un modèle sur cet ordinateur. L'aperçu en direct est désactivé dans ce mode.",
-        "urlLabel": "Adresse du serveur",
-        "urlHelp": "Adresse du serveur T3 Code, port compris.",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "Jeton d'accès",
-        "tokenHelp": "Créez-en un sur le serveur avec : t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "Limiter Automatique à mes langues",

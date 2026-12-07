@@ -448,6 +448,34 @@
       "rescan": {
         "label": "再スキャン",
         "tooltip": "Handy を使わずに models フォルダーまたは Hugging Face キャッシュに追加されたモデルを再スキャンします"
+      },
+      "source": {
+        "local": "このコンピューター",
+        "remote": "別のコンピューター"
+      },
+      "serve": {
+        "title": "他のデバイスと共有",
+        "description": "他のコンピューターが、このコンピューターのモデルで文字起こしできます。下のアドレスとトークンを渡してください。",
+        "address": "アドレス",
+        "addressHelp": "相手のコンピューターがこの名前を見つけられない場合は、このコンピューターの Tailscale 名または IP を使ってください。",
+        "token": "アクセストークン",
+        "tokenHelp": "相手のコンピューターに貼り付けてください。トークンを持つ人は誰でもこのコンピューターのモデルを使えます。",
+        "failed": "サーバーを起動できませんでした: {{error}}"
+      },
+      "remote": {
+        "urlLabel": "サーバーアドレス",
+        "urlHelp": "ポートを含む T3 Code サーバーのアドレス。",
+        "urlPlaceholder": "http://macbook:3773",
+        "tokenLabel": "アクセストークン",
+        "tokenHelp": "提供側の Handy (モデル → このコンピューター) からコピーしてください。T3 Code の場合は次のコマンドで作成します: t3 auth session issue --scope orchestration:operate --token-only",
+        "check": "確認",
+        "checking": "確認中…",
+        "handy": "Handy が応答しました。モデル: {{model}}",
+        "handyNoModel": "Handy が応答しました。モデルが選択されていません",
+        "t3": "T3 Code が応答しました",
+        "unauthorized": "アクセストークンが正しくありません",
+        "unreachable": "サーバーに接続できません: {{error}}",
+        "note": "モデルはサーバー側で選択されます。録音中のライブテキストは表示されません。"
       }
     },
     "languages": {
@@ -627,15 +655,6 @@
       "longFormChunking": {
         "title": "長い音声の分割",
         "description": "文字起こしの前に長い録音を無音部分で分割します。通常、文字起こしの精度が向上します。ファイルの文字起こしと長い再文字起こしは常に分割されます。"
-      },
-      "remoteTranscription": {
-        "title": "T3 Code サーバー",
-        "description": "このコンピューターでモデルを読み込む代わりに、録音を T3 Code サーバーへ送信します。このモードではライブプレビューはオフです。",
-        "urlLabel": "サーバーアドレス",
-        "urlHelp": "ポートを含む T3 Code サーバーのアドレス。",
-        "urlPlaceholder": "http://macbook:3773",
-        "tokenLabel": "アクセストークン",
-        "tokenHelp": "サーバーで次のコマンドで作成します: t3 auth session issue --scope orchestration:operate --token-only"
       },
       "languageDetection": {
         "title": "自動を自分の言語に限定",
