@@ -179,8 +179,8 @@ mkdir -p "$SDK"/include "$SDK"/lib "$SDK"/bin
 ln -sfn "$(brew --prefix vulkan-headers)/include/vulkan" "$SDK/include/vulkan"
 ln -sfn "$(brew --prefix vulkan-headers)/include/vk_video" "$SDK/include/vk_video"
 ln -sfn ~/cross/spirv-headers/include/spirv "$SDK/include/spirv"
-mkdir -p "$SDK/share"
-ln -sfn ~/cross/spirv-headers/share/cmake/SPIRV-Headers "$SDK/share/SPIRV-Headers"
+mkdir -p "$SDK/share/cmake"
+ln -sfn ~/cross/spirv-headers/share/cmake/SPIRV-Headers "$SDK/share/cmake/SPIRV-Headers"
 ln -sfn ~/cross/vulkan-mingw/libvulkan-1.a "$SDK/lib/libvulkan-1.a"
 ln -sfn "$(command -v glslc)" "$SDK/bin/glslc"
 ```
