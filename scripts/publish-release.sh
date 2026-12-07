@@ -79,6 +79,8 @@ Personal Handy build — upstream ${UPSTREAM_BASE} plus fork features.
 - Per-prompt post-processing shortcuts with provider and model overrides.
 - Shared preferred spellings and recognition variants (custom words), corrected locally before optional LLM post-processing.
 - Shortcut binding conflict detection and resolution.
+- Transcribe on another computer: point Handy at a Handy or T3 Code server (Models → Another Computer), so only one machine holds the model.
+- Share this computer's model with other devices (Models → This Computer → Share With Other Devices, port 4777, token-protected). Use it over Tailscale or a trusted LAN only.
 
 **Install**
 - Windows x64: run the \`${product}_${version}_x64-setup.exe\` installer (normal or portable). Unsigned: Windows may show an unknown-publisher warning.
