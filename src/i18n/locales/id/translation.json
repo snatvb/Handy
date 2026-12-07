@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Alamat Server",
-        "urlHelp": "Alamat server T3 Code, termasuk port.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Alamat server transkripsi (Handy atau T3 Code), termasuk port.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Token Akses",
         "tokenHelp": "Salin dari Handy yang menjadi server (Model → Komputer Ini). Untuk T3 Code, buat dengan: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Periksa",

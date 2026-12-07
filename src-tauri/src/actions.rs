@@ -537,7 +537,7 @@ impl ShortcutAction for TranscribeAction {
 
         // Load ASR model and VAD model in parallel
         let kickoff_started = Instant::now();
-        let remote = get_settings(app).remote_transcription.is_active();
+        let remote = get_settings(app).remote_transcription.enabled;
         // An empty selection has nothing to load; the check below says so.
         let selected_model = get_settings(app).selected_model;
         let load_started = !remote && !selected_model.is_empty() && tm.initiate_model_load(true);

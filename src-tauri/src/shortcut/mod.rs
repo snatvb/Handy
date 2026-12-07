@@ -1675,9 +1675,17 @@ pub fn change_remote_transcription_setting(
     remote: settings::RemoteTranscription,
 ) -> Result<(), String> {
     let mut settings = settings::get_settings(&app);
+    let switched_to_remote = remote.enabled && !settings.remote_transcription.enabled;
     settings.remote_transcription = remote;
     settings::write_settings(&app, settings);
     crate::remote_transcription::server::sync(&app);
+    if switched_to_remote {
+        let tm =
+            app.state::<std::sync::Arc<crate::managers::transcription::TranscriptionManager>>();
+        if tm.is_model_loaded() && !tm.job_active() && !crate::tray::dictation_in_progress(&app) {
+            tm.request_unload();
+        }
+    }
     Ok(())
 }
 

@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "सर्वर पता",
-        "urlHelp": "पोर्ट सहित T3 Code सर्वर का पता।",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "पोर्ट सहित ट्रांसक्रिप्शन सर्वर (Handy या T3 Code) का पता।",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "एक्सेस टोकन",
         "tokenHelp": "इसे सर्व कर रहे Handy से कॉपी करें (मॉडल → यह कंप्यूटर)। T3 Code के लिए इस कमांड से बनाएँ: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "जाँचें",

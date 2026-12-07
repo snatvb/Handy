@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Adresa serveru",
-        "urlHelp": "Adresa serveru T3 Code včetně portu.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Adresa přepisového serveru (Handy nebo T3 Code) včetně portu.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Přístupový token",
         "tokenHelp": "Zkopírujte ho z Handy, který slouží jako server (Modely → Tento počítač). Pro T3 Code ho vytvořte příkazem: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Zkontrolovat",

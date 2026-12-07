@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "服务器地址",
-        "urlHelp": "T3 Code 服务器地址，包含端口。",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "转录服务器（Handy 或 T3 Code）地址，包含端口。",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "访问令牌",
         "tokenHelp": "从提供服务的 Handy 中复制（模型 → 本机）。对于 T3 Code，请用以下命令创建：t3 auth session issue --scope orchestration:operate --token-only",
         "check": "检查",

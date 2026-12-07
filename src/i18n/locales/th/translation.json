@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "ที่อยู่เซิร์ฟเวอร์",
-        "urlHelp": "ที่อยู่ของเซิร์ฟเวอร์ T3 Code รวมพอร์ต",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "ที่อยู่ของเซิร์ฟเวอร์ถอดเสียง (Handy หรือ T3 Code) รวมพอร์ต",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "โทเค็นการเข้าถึง",
         "tokenHelp": "คัดลอกจาก Handy ที่ให้บริการ (โมเดล → คอมพิวเตอร์เครื่องนี้) สำหรับ T3 Code ให้สร้างด้วยคำสั่ง: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "ตรวจสอบ",

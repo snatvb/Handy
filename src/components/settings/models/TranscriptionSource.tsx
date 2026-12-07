@@ -34,7 +34,6 @@ const useRemote = () => {
   return { remote, save, updating: isUpdating("remote_transcription") };
 };
 
-/** Where recordings are transcribed: here, or on another computer. */
 export const SourceTabs: React.FC = () => {
   const { t } = useTranslation();
   const { remote, save, updating } = useRemote();
@@ -67,7 +66,6 @@ export const SourceTabs: React.FC = () => {
   );
 };
 
-/** Lets other computers transcribe on this one's model. */
 export const ServeToOthers: React.FC = () => {
   const { t } = useTranslation();
   const { getSetting, refreshSettings } = useSettings();
@@ -165,10 +163,9 @@ const CheckResult: React.FC<{ check: ServerCheck }> = ({ check }) => {
   }
 };
 
-/** The computer that transcribes for this one. */
 export const RemoteServer: React.FC = () => {
   const { t } = useTranslation();
-  const { remote, save, updating } = useRemote();
+  const { remote, save } = useRemote();
   const [url, setUrl] = useState(remote.url);
   const [token, setToken] = useState(remote.token);
   const [check, setCheck] = useState<ServerCheck | null>(null);
@@ -209,7 +206,6 @@ export const RemoteServer: React.FC = () => {
             onChange={(event) => setUrl(event.target.value)}
             onBlur={saveFields}
             placeholder={t("settings.models.remote.urlPlaceholder")}
-            disabled={updating}
             spellCheck={false}
             className="w-64"
           />
@@ -225,7 +221,6 @@ export const RemoteServer: React.FC = () => {
             value={token}
             onChange={(event) => setToken(event.target.value)}
             onBlur={saveFields}
-            disabled={updating}
             autoComplete="off"
             className="w-64"
           />

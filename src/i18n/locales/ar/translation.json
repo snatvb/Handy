@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "عنوان الخادم",
-        "urlHelp": "عنوان خادم T3 Code مع المنفذ.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "عنوان خادم التفريغ (Handy أو T3 Code) مع المنفذ.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "رمز الوصول",
         "tokenHelp": "انسخه من Handy الذي يعمل كخادم (النماذج ← هذا الكمبيوتر). بالنسبة إلى T3 Code، أنشئ واحدًا باستخدام: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "تحقق",

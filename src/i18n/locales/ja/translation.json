@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "サーバーアドレス",
-        "urlHelp": "ポートを含む T3 Code サーバーのアドレス。",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "ポートを含む文字起こしサーバー（Handy または T3 Code）のアドレス。",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "アクセストークン",
         "tokenHelp": "提供側の Handy (モデル → このコンピューター) からコピーしてください。T3 Code の場合は次のコマンドで作成します: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "確認",

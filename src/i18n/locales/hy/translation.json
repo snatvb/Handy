@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Սերվերի հասցե",
-        "urlHelp": "T3 Code սերվերի հասցեն՝ պորտով։",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Տառադարձման սերվերի (Handy կամ T3 Code) հասցեն՝ պորտով։",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Մուտքի թոքեն",
         "tokenHelp": "Պատճենեք այն սպասարկող Handy-ից (Մոդելներ → Այս համակարգիչը)։ T3 Code-ի համար ստեղծեք մեկը այս հրամանով՝ t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Ստուգել",

@@ -7,12 +7,13 @@ use std::time::Instant;
 use transcribe_cpp::Transcript;
 
 use super::{
-    agreed_language, engine_error, post_process_transcription_text, real_time_factor, BatchContext,
-    Transcription, TranscriptionManager,
+    agreed_language, decode_remote, engine_error, finish_text, post_process_transcription_text,
+    real_time_factor, BatchContext, Transcription, TranscriptionManager,
 };
 use crate::audio_toolkit::chunking::Chunker;
 use crate::engine_supervisor::EngineError;
 use crate::managers::audio::create_detector;
+use crate::settings::get_settings;
 
 /// Tries per chunk when a dictation's cancel interrupts it.
 const MAX_CHUNK_ATTEMPTS: usize = 3;
@@ -46,6 +47,20 @@ impl TranscriptionManager {
             return Ok(Some(Transcription {
                 text: String::new(),
                 language: None,
+            }));
+        }
+
+        let settings = get_settings(&self.app_handle);
+        if settings.remote_transcription.enabled {
+            if !control.proceed() {
+                return Ok(None);
+            }
+            let outcome = decode_remote(&settings, &audio)?;
+            control.progress(total, total);
+            let language = outcome.setup.spoken_language(None);
+            return Ok(Some(Transcription {
+                text: finish_text(outcome, &settings),
+                language: Some(language),
             }));
         }
 

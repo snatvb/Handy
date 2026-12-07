@@ -432,19 +432,11 @@ pub enum LanguageDetectionMode {
     Always,
 }
 
-/// Transcribe on a T3 Code server instead of a local model, so one machine
-/// holds the model for every device.
 #[derive(Clone, Default, PartialEq, Eq, Serialize, Deserialize, Type)]
 pub struct RemoteTranscription {
     pub enabled: bool,
     pub url: String,
     pub token: String,
-}
-
-impl RemoteTranscription {
-    pub fn is_active(&self) -> bool {
-        self.enabled && !self.url.trim().is_empty()
-    }
 }
 
 impl fmt::Debug for RemoteTranscription {
@@ -464,7 +456,6 @@ impl fmt::Debug for RemoteTranscription {
     }
 }
 
-/// Lets other devices transcribe on this machine's model.
 #[derive(Clone, Default, PartialEq, Eq, Serialize, Deserialize, Type)]
 pub struct TranscriptionServer {
     pub enabled: bool,

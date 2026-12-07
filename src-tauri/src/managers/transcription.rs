@@ -1020,7 +1020,7 @@ impl TranscriptionManager {
         let settings = get_settings(&self.app_handle);
         let outcome = match live {
             Some(outcome) => outcome,
-            None if settings.remote_transcription.is_active() => decode_remote(&settings, &audio)?,
+            None if settings.remote_transcription.enabled => decode_remote(&settings, &audio)?,
             None => self.decode_batch(audio)?,
         };
         let language = outcome
@@ -1061,6 +1061,31 @@ impl TranscriptionManager {
         })
     }
 
+    /// Recognises a clip for another device: in the language it asked for,
+    /// without this machine's dictionary, filler removal or vocabulary, which
+    /// the device applies itself.
+    pub fn transcribe_for_client(
+        &self,
+        audio: Vec<f32>,
+        language: String,
+        translate_to_english: bool,
+    ) -> Result<String> {
+        let mark = self.engine.cancel_mark();
+        self.touch_activity();
+        self.initiate_model_load(false);
+        let info = self.wait_for_model()?;
+        let mut settings = get_settings(&self.app_handle);
+        settings.selected_language = language;
+        settings.translate_to_english = translate_to_english;
+        settings.custom_words.clear();
+        let batch = self.batch_context_with(info, settings, &audio)?;
+        let outcome = self.transcribe_cpp(mark, batch, audio);
+        if !crate::tray::dictation_in_progress(&self.app_handle) {
+            self.maybe_unload_immediately("transcription for another device");
+        }
+        Ok(outcome?.text)
+    }
+
     /// Decode a whole clip with the loaded model, loading it first if a load
     /// is under way.
     fn decode_batch(&self, audio: Vec<f32>) -> Result<RunOutcome> {
@@ -1076,17 +1101,28 @@ impl TranscriptionManager {
     /// `audio` runs with: the loaded model, the settings, and the language
     /// resolved for it.
     fn batch_context(&self, audio: &[f32]) -> Result<BatchContext> {
+        let info = self.wait_for_model()?;
+        self.batch_context_with(info, get_settings(&self.app_handle), audio)
+    }
+
+    fn wait_for_model(&self) -> Result<LoadedInfo> {
         {
             let mut is_loading = self.is_loading.lock().unwrap();
             while *is_loading {
                 is_loading = self.loading_condvar.wait(is_loading).unwrap();
             }
         }
-        let Some(info) = self.engine.loaded() else {
-            return Err(anyhow::anyhow!("Model is not loaded for transcription."));
-        };
+        self.engine
+            .loaded()
+            .ok_or_else(|| anyhow::anyhow!("Model is not loaded for transcription."))
+    }
 
-        let settings = get_settings(&self.app_handle);
+    fn batch_context_with(
+        &self,
+        info: LoadedInfo,
+        settings: AppSettings,
+        audio: &[f32],
+    ) -> Result<BatchContext> {
         // Validate against the model that's actually loaded (which can differ
         // from settings.selected_model when a caller loaded a specific model —
         // e.g. the --transcribe-file path's --model), not the persisted
@@ -1391,8 +1427,8 @@ fn run_setup(info: &LoadedInfo, settings: &AppSettings, language: LanguageDecisi
     }
 }
 
-/// A whole clip transcribed on the T3 Code server. The server's model is
-/// unknown here, so the run follows the selected language as given.
+/// The server's model is unknown here, so the run follows the selected
+/// language as given.
 fn decode_remote(settings: &AppSettings, audio: &[f32]) -> Result<RunOutcome> {
     let setup = remote_setup(settings);
     let text = crate::remote_transcription::transcribe(

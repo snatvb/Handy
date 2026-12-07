@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Szervercím",
-        "urlHelp": "A T3 Code-szerver címe a porttal együtt.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Az átíró szerver (Handy vagy T3 Code) címe a porttal együtt.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Hozzáférési token",
         "tokenHelp": "Másolja ki a szolgáltató Handyből (Modellek → Ez a számítógép). T3 Code-hoz hozzon létre egyet ezzel: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Ellenőrzés",

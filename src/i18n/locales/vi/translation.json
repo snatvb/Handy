@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Địa chỉ máy chủ",
-        "urlHelp": "Địa chỉ máy chủ T3 Code, kèm cổng.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Địa chỉ máy chủ phiên âm (Handy hoặc T3 Code), kèm cổng.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Mã truy cập",
         "tokenHelp": "Sao chép từ Handy đang làm máy chủ (Mô hình → Máy tính này). Với T3 Code, hãy tạo bằng lệnh: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Kiểm tra",

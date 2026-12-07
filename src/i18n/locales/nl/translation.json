@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Serveradres",
-        "urlHelp": "Adres van de T3 Code-server, inclusief poort.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Adres van de transcriptieserver (Handy of T3 Code), inclusief poort.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Toegangstoken",
         "tokenHelp": "Kopieer het van de serverende Handy (Modellen → Deze computer). Maak voor T3 Code er een aan met: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Controleren",

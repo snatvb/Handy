@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "כתובת השרת",
-        "urlHelp": "כתובת שרת T3 Code כולל הפורט.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "כתובת שרת התמלול (Handy או T3 Code) כולל הפורט.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "אסימון גישה",
         "tokenHelp": "העתיקו אותו מ-Handy שמשמש כשרת (מודלים ← המחשב הזה). עבור T3 Code, צרו אחד באמצעות: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "בדיקה",

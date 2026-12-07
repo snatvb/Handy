@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Адрес на сървъра",
-        "urlHelp": "Адрес на сървъра T3 Code, включително порта.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Адрес на сървъра за разпознаване (Handy или T3 Code), включително порта.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Токен за достъп",
         "tokenHelp": "Копирайте го от Handy, който служи като сървър (Модели → Този компютър). За T3 Code създайте такъв с: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Проверка",

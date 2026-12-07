@@ -22,13 +22,11 @@ const REQUEST_TIMEOUT: Duration = Duration::from_secs(120);
 const CHECK_TIMEOUT: Duration = Duration::from_secs(10);
 const ERROR_BODY_LIMIT: usize = 300;
 
-/// What a remote run is asked to do, read from Handy's settings.
 pub struct RemoteRequest<'a> {
     pub language: &'a str,
     pub translate_to_english: bool,
 }
 
-/// Who answered at the configured address.
 #[derive(Serialize, Type)]
 #[serde(tag = "kind", rename_all = "snake_case")]
 pub enum ServerCheck {
@@ -69,7 +67,6 @@ pub fn transcribe(
     block_on_own_thread(post(&url, &token, body))
 }
 
-/// Asks the server at `url` who it is, without sending audio.
 pub async fn check(url: &str, token: &str) -> ServerCheck {
     let url = match endpoint(url, STATUS_PATH) {
         Ok(url) => url,

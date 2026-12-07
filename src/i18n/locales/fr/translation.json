@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Adresse du serveur",
-        "urlHelp": "Adresse du serveur T3 Code, port compris.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Adresse du serveur de transcription (Handy ou T3 Code), port compris.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Jeton d'accès",
         "tokenHelp": "Copiez-le depuis le Handy qui sert de serveur (Modèles → Cet ordinateur). Pour T3 Code, créez-en un avec : t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Vérifier",

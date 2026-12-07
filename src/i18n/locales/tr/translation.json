@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "Sunucu Adresi",
-        "urlHelp": "Port dahil T3 Code sunucusunun adresi.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "Port dahil transkripsiyon sunucusunun (Handy veya T3 Code) adresi.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "Erişim Belirteci",
         "tokenHelp": "Sunucu olarak çalışan Handy'den kopyalayın (Modeller → Bu Bilgisayar). T3 Code için şu komutla oluşturun: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "Denetle",

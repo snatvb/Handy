@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "서버 주소",
-        "urlHelp": "포트를 포함한 T3 Code 서버 주소입니다.",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "포트를 포함한 전사 서버(Handy 또는 T3 Code) 주소입니다.",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "액세스 토큰",
         "tokenHelp": "서버 역할을 하는 Handy(모델 → 이 컴퓨터)에서 복사하세요. T3 Code는 다음 명령으로 만드세요: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "확인",

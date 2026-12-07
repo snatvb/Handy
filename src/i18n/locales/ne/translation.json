@@ -464,8 +464,8 @@
       },
       "remote": {
         "urlLabel": "सर्भर ठेगाना",
-        "urlHelp": "पोर्टसहित T3 Code सर्भरको ठेगाना।",
-        "urlPlaceholder": "http://macbook:3773",
+        "urlHelp": "पोर्टसहित ट्रान्सक्रिप्सन सर्भर (Handy वा T3 Code) को ठेगाना।",
+        "urlPlaceholder": "http://macbook:4777",
         "tokenLabel": "पहुँच टोकन",
         "tokenHelp": "सेवा दिइरहेको Handy (मोडेलहरू → यो कम्प्युटर) बाट कपी गर्नुहोस्। T3 Code का लागि यो आदेशले बनाउनुहोस्: t3 auth session issue --scope orchestration:operate --token-only",
         "check": "जाँच गर्नुहोस्",
